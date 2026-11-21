@@ -1,6 +1,6 @@
 ﻿l_english:
- CONSTRUCTION_VIEW_LABLE:0 "Construction"
- CONSTRUCTION_LOCATION_LABEL:0 "Location"
+ CONSTRUCTION_VIEW_LABLE:0 "Будівництво"
+ CONSTRUCTION_LOCATION_LABEL:0 "Локація"
  CONSTRUCTION_LOCATION_DESC:0 "The target location of each construction"
  CONSTRUCTION_TASK_LABEL:0 "Task"
  CONSTRUCTION_TASK_DESC:0 "What is being produced"

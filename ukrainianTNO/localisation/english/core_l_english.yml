@@ -1104,6 +1104,7 @@
  UNIT_BUTTON_DESC:0 "Шаблон: §Y$TYPE$§!"
  UNIT_BUTTON_FAKE_ARMY_DESC:0 "Шаблон у підробних розвідданих: §Y$TYPE$§!"
  UNIT_BUTTON_ACTION:0 "(Клацніть, щоби переглянути подробиці)"
+ UNIT_BUTTON_EDIT_ACTION: "§GShift + ЛКМ§! щоб відкрити в конструкторі дивізій"
  UNIT_BUTTON_RIGHT_CLICK_EDIT_ACTION: "§GПКМ§!, щоб відкрити конструктор дивізій"
  UNIT_BUTTON_OPEN_RECRUITMENT_ACTION: "§GCtrl+Натисніть§!, щоб завербувати та розмістити"
  UNIT_DESTINATION:0 "Пункт призначення: $STATE|Y$"
