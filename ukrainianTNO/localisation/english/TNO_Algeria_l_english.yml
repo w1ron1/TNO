@@ -1,16 +1,16 @@
 ﻿l_english:
 #Country Name
  ALG:0 "Французький Алжир"
- ALG_DEF:0 "французькі департаменти Алжиру"
- ALG_ADJ:0 "п’є-нуар"
+ ALG_DEF:0 "Французькі департаменти Алжиру"
+ ALG_ADJ:0 "П’є-нуар"
 
  ALG_french: "Французький Алжир"
- ALG_french_DEF: "французькі департаменти Алжиру"
- ALG_french_ADJ: "французький"
+ ALG_french_DEF: "Французькі департаменти Алжиру"
+ ALG_french_ADJ: "Французьк"
 
  ALG_native_despotism: "Республіка Алжир"
  ALG_native_despotism_DEF: "Республіка Алжир"
- ALG_native_despotismy_ADJ: "алжирський"
+ ALG_native_despotismy_ADJ: "Алжирськ"
 #Parties
  ALG_communist_party:0 "ПКА"
  ALG_communist_party_long:0 "Алжирська комуністична партія"
