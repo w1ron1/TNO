@@ -667,7 +667,7 @@ USA_rfk_national_healthcare_system_desc:0 "With penstrokes on a stack of paper, 
  bobby.contelpro.20.t: "Infiltrating the John Birch Society" #placeholder
  bobby.contelpro.20.desc: "TOP SECRET/[?global.date.GetDateStringNoHourLong]\n\nFROM [M. FELT]\n\nMEMORANDUM FOR THE PRESIDENT\n\nSUBJECT: [JOHN BIRCH SOCIETY]\n\n1. The arch-conservative John Birch Society has been spreading ideas contrary to the basic principles of Americanism. This includes hateful rhetoric, rabid anti-progressivism, and possible collusion with enemies of the United States. Additionally, they have been threatening the very social fabric of our nation.\n\n2. Letting them operate freely and without surveillance is impossible. Banning them outright, however, is unfeasible. Operatives have been dispatched to infiltrate the Society. Multiple state chapters of the Society have already been infiltrated. Such actions are to continue until enough information on the Society is found.\n\n3. Further actions are to be taken once the Society is deemed to be adequately infiltrated. Bugs are to be placed in offices, meeting places, and sensitive places related to high-ranking Society members. Widespread surveillance is to be enacted. Said surveillance is to be conducted with the utmost caution. Said surveillance cannot be allowed to be leaked."
  bobby.contelpro.20.a: "FIDELITY, BRAVERY, AND INTEGRITY."
- 
+
  bobby.contelpro.21.t: "Perched on a Birch Tree" #placeholder
  bobby.contelpro.21.desc: ""Mrs. Schlafly, do you confirm the claims that you are part of the John Birch Society?"\n\n"Mrs. Schlafly, what do you have to say about the number of prominent Republicans who have called for your expulsion from the party?"\n\n"Mrs. Schlafly, were you aware of the Society's radical character when you decided to associate with them?"\n\nA sea of microphones, and a fleet of journalists, were crowding around Phyllis Schlafly, as she tried, under the driving rain, to make her way to her husband's office. The revelation had been a bombshell, and an especially unpleasant one, considering the Birchers' rather... unsavory reputation; the sheer amount of journalists, however, was still unexpected. As she saw one microphone too many pass in front of her face, she grabbed the nearest one and began to speak, with fury in her voice.\n\n"The only comments I have to make, gentlemen," Schlafly said, as the journalists almost univocally quieted down, "is that if the Republicans don't feel I'm fashionable enough, they're welcome to say it to my face! In fact, I won't engage further with a party that rejects family values on a whim to pander to Marxist agitators!"\n\nA torrent of "Mrs. Schlafly!" started back up again, as the activist finally entered the office, locking the door behind her.\n\n"Mrs. Schlafly, morning" Fred's secretary said. "Phone's been ringing for half an hour now! I told them to get lost, but they keep calling back!""
  bobby.contelpro.21.a: "Today was gonna be a long day."
@@ -1469,7 +1469,6 @@ bobby.95.b:0 "You are a mangy, lowdown scoundrel."
 
  USA_rfk_safety_tooltip:0 "Begin work on a new bill"
  USA_RFK_working_on_CRA:0 "Planning the Civil Rights bill"
-# USA_RFK_finished_CRA:0 "Finished with the Civil Rights Act" #duplicate loc key
  USA_RFK_FR_temp_vote:0 "Already used your connections for support"
 
  ##Decisions
@@ -2241,8 +2240,8 @@ USA_NPP_land_research:0 "Focus on Ground Research"
 NPP_AIR_RESEARCH:0 "Air Force Focused Research"
 NPP_LAND_RESEARCH:0 "Army Focused Research"
 NPP_NAVAL_RESEARCH:0 "Navy Focused Research"
-NPP_FP_IC_BOOST_2:0 "Mass Producing Air Equipment"
 NPP_FP_IC_BOOST_1:0 "Mass Producing Infantry Equipment"
+NPP_FP_IC_BOOST_2:0 "Mass Producing Air Equipment"
 USA_NPP_air_research:0 "Focus on Aerial Research"
 NPP_Fighting_For_America:0 "New decisions to §Ylower the destabilizing §Rpacifism§! in the nation§! will be §Gunlocked§!.\n"
 USA_NPP_Denounce_Japanese_Imperialism_Decision:0 "Denounce Japanese Imperialism"
@@ -2344,7 +2343,6 @@ NPP.FP.We.Said.We.Would.Return.tt:0 "Gives extra options for sabotaging Philippi
 NPP.FP.Contact.The.Holdouts.tt:0 "Reduces Philippines stability by 4%"
 NPP.FP.Indonesia.US.support.tt:0 "Guns and exiles will be sent to Indonesia to help out the rebel cause!"
 NPP.FP.Indonesia.US.support.2.tt:0 "Sends further aid to the Indonesian rebels."
-#NPP.FP.Contact.The.Holdouts.tt:0 "Reduces Philippines stability by 4%" #duplicate loc key
 NPP.FP.Hearts.And.Minds.Operations.tt:0 "Reduces Vietnam's stability by 4%"
 NPP.FP.Hit.Em.Where.It.Hurts.tt:0 "We will strike out against Philippines's and Vietnam's industries."
 NPP_FP_united_and_ready:0 "This will add war support to every OFN nation."
@@ -2458,12 +2456,6 @@ USA_The_Sun_Begins_To_Set_desc:0 "It has begun. We have set Asia aflame, and the
 NPP_FP_invest_in_allies_category:0 "Investing in Allies"
 NPP_FP_invest_in_allies_category_desc:0 "For us to be able to defend our bloc from the influence of undesirable foreign powers that seek to end liberty for their own gain, we need to strengthen our fellow members of the Organization of Free Nations, so that they may be able to defend themselves properly in the event of a war.\n\nOutside of weaponry, we can also aid in building up their economy, for it is more likely that this cold war is won by the strength of our economy than it is by the roaring of gunfire and artillery."
 NPP_FP_invest_in_Canada:0 "Invest in Canada"
-#NPP_FP_invest_in_Canada:0 #duplicate loc key
-
-
-
-
-
 
 bobby.100.t:0 "One Last Time"
 bobby.100.desc:0 "The ride to Arlington National Cemetery had become a familiar one to Robert Kennedy. He knew every bump, every stop, every turn on the roads that led him to the place where he had celebrated his greatest triumphs and dealt with his most devastating defeats. As the guards gave their familiar salute towards the presidential convoy going into the complex, he remained lost in thought, desperately trying to push away what he had come here to do and instead focus on the memories he had made there before. Like that night Congress passed the Civil Rights Act, after having to move heaven and earth to finally deliver the promises of America to so many, and had fallen asleep beside him open bottle of champagne in hand.\n\nThose feelings of warmth were the only thing that powered him to get out of the car and walk over to the calling flame, but even they couldn't defeat the sense of finality that washed over him as he stopped and finally looked towards where his brother rested. All he could do was simply stare and shiver as the memories of fortitude were replaced by ones involving Jack, long pushed down by both repression and the strains of governance. The ferociousness of Hyannis touch football, the giddiness of him winning the VP nomination, the glow of undying loyalty as his Chief of Staff... He wasn't his charismatic, secure self anymore, and with all his remaining strength he took the note he had held in his clenched fist and laid it down next to the dancing flame. He stared at it, as the feelings of utmost anger, sadness, and loss died down inside of him, before abruptly walking back to the limo. Not a word was uttered by the Secret Service as he grasped onto Ethel, as memories of old faded away and the realization that he had finally made his family's legacy whole set in. After years of fighting, scraping, and clawing, he had secured what his brother had died for, what he had fought for every single day since that horrible moment. Tears poured down his cheeks as the limousine drew away, and he said goodbye to Arlington for the last time.\n\nDusk fell. An elderly groundskeeper shuffled between the rows of headstones, tidying them, making sure they would look perfect to the families who would come through those gates in the morning. Checking on the Eternal Flame, he saw a piece of paper. He picked it up, unfolded it, and pondered the words of a grieving brother's soul finally at peace."
@@ -2532,3 +2524,8 @@ scp.5.a:0 ""Come on, y'all, let's get some milkshakes.""
 scp.6.t:0 "A Cause with No Home"
 scp.6.desc:0 ""Godfuckingdamnit!" screamed Private Henry Prescott, as he kicked a massive dent into the front of his locker, causing his roommate to grab him and shove him back, making sure he didn't kick a hole in the wall or anything like that. He's lucky the mirror didn't crack, as it fell from the wall and bounced on the carpeted floor.\n\n"Henry, what the fuck was that, don't go busting shit up just cause you're mad!" cried his roommate, Private Wallace Deacon, as he ripped him back.\n\n"Don't tell me what the fuck to do, man!" screamed Prescott, as he went and laid down on his bed.\n\n"Look, I get it. I've been wanting to get a good education all my life, I've been wanting to be an engineer ever since I could hold a fucking wrench, I get it. The Army Modernization Program was gonna help us all out, get that education we all want, and the government fucked us. We can't go busting holes in things just cause we're mad about it though, Henry." Private Deacon said.\n\nBut Private Prescott couldn't relinquish his anger, nor the dents he's already caused in the room. He thought about back home in Virginia, where he wanted to work with kids, get them therapy, help them with their issues, he was always just a few hundred off from affording a college career, however. But dejection and disillusionment was all he could feel, as he looked up and saw President Jackson looking just as disappointed and pissed off as he was."
 scp.6.a:0 "What a fucking mess."
+
+# ===== Рядки з UA, яких немає в EN (перенесено в кінець) =====
+# USA_RFK_finished_CRA:0 "Finished with the Civil Rights Act" #duplicate loc key
+#NPP.FP.Contact.The.Holdouts.tt:0 "Reduces Philippines stability by 4%" #duplicate loc key
+#NPP_FP_invest_in_Canada:0 #duplicate loc key

@@ -3,15 +3,15 @@
  SL_open_button_tt: "§FМіста та пам'ятки в межах §Y[THIS.GetSLName]§!\n--------------\n§GПравий клац§! щоб §Yпереглянути історію штату на мапі.§!§!"
  SL_state_lore_mapicon_tt: "Міста в межах §Y[FROM.GetSLName]§!\n--------------\n§GRКлацніть§! для доступу до цього запису.\n§GПравий клац§! для §Yвимкнення перегляду історії штату на мапі.§!"
  SL_entry_amount_tt: "§Y[FROM.GetSLName]§! містить §Y[?FROM.lore_entries^num]§! запису лору."
- 
+
  SL_customname_guangzhou: "одна з §EТрьох перлин§!"
  SL_customname_mukden: "§fПромислове серце Маньчжурії§!"
  SL_customname_manchuria: "один з §fТрьох гвинтиків§!"
 
  # Notes
- 
+
  # [GetSLName] is a scripted loc used to get custom names, for example, Guangzhou, Hong Kong, and Macaw's name is called "The Three Pearls" instead of the usual state name it's parented in, located in TNO_state_lore_misc_scripted_localisation.txt
- 
+
  # INITIALS are preferably airport codes: for example LAX as Los Angeles, but not when it doesn't make sense, i.e. OPO as Porto. I chose to use POR in that case.
 
  state_lore_initials.1: "ҐЕР"
@@ -836,7 +836,7 @@
  state_lore_initials.198: "МНР"
  state_lore_name.198: "Монреаль"
  state_lore_desc.198: "Montréal, founded in 1642 as Ville-Marie at the confluence of the St. Lawrence and Petite Riviere, is Canada and Quebec's largest city. Montréal is the greatest economic hub in Canada, only rivaled by Toronto further inland, which has been steadily closing the gap. Montréal is more than just an economic hub; it is also the heart of French culture in Canada. Hundreds of Catholic churches inhabit the city, where English and French traditions combine into a unique cultural identity, one they will ardently defend until the end of time. Montréal's political importance cannot be understated, as a politician that angers the French will find voters numbered in the hundreds of thousands ready to oppose them."
- 
+
  state_lore_initials.199: "КЛҐ"
  state_lore_name.199: "Калґарі"
  state_lore_desc.199: "One of Canada's largest cities and the largest in Alberta, Calgary is the heart of the western provinces. Calgary started as a fort built in 1876 until the Canadian Pacific Railway reached the area in 1883. Calgary became like many towns that made up the American Wild West, with a dysfunctional local government and a slow economy. Despite the poor start, the city quickly grew into an economic and cultural center. The Calgary Stampede is an annual rodeo that's among the largest in the world. The discovery of oil has made it the center of the city's economy, which has also become the focus of Alberta's disputes with the government. The free spirit of Calgary represents the growing rift between Ontario and the west, and its citizens wonder if they'll ever be seen truly equally."
@@ -928,55 +928,55 @@
  state_lore_initials.221: "АСМ"
  state_lore_name.221: "Асмера"
  state_lore_desc.221: "An ancient city dating back to the Middle Ages when it was known as "Arbaete Asmara", or "the Union of the Four" to celebrate its foundation by four local clans, Asmara was among the first Italian colonies. Growing exponentially ever since the end of the XIX century from the influx of Italian colonists, the city has been almost entirely rebuilt by Italian architects: everything, from the gubernatorial palace to the large roads, reflect the influence of Italian - and later, fascist - style, so much that it is commonly nicknamed "the African Rome."\n\nAfter the conquest of Ethiopia, Asmara grew even more as trade routes to and from Addis Abeba passed through the port of Massaua. Boasting a population of almost two hundred thousands, almost two thirds of which Italian, the regional capital of Eritrea is also the second most industrialized city in Italian East Africa after Addis Abeba itself, with several subsidiaries of Italian industries such as FIAT and Ansaldo, as well as an important recruitment center: the Ascari are, in fact, the main pillar upon which the colonial garrison relies upon, and their veterans often receive land and pensions which elevate them far above their brethren.\n\nUnder the shiny façade of a bustling city, however, lies the ugly truth of colonial occupation. Far from the beautiful parks and modern service buildings of the city center, Asmara's outskirts are occupied by slums where tens of thousands of natives live in extremely poor conditions, while unofficial, but deeply entrenched, bureaucratic practices make sure that few, if any native can have a chance to increase their status if not by enlisting in the Ascari: this situation is not only known, but to some extent encouraged by the government in Rome, as the Italianization of the province proceeds."
- 
+
  state_lore_initials.222: "ЕСС"
  state_lore_name.222: "Ессен"
  state_lore_desc.222: "Located at the center of the Ruhr, Essen is the energy capital of Germany. While originally founded as an ecclesiastical principality, it would quickly grow in the 19th century into one of the most important industrial hubs in the country through the development of ironworks and steelworks.\n\nThe city is vital for the energetic supply of the Reich, possessing one of the largest coal mines in the world, the Zollverein coal-mine complex, and harboring the leading German energy providers. Home of the Krupp industrial conglomerate, economic activities have diversified to include construction, chemical, glassworks, and factories for textiles. Also known for being a metropolis of culture and art, Essen stands as a symbol of the past and the future."
- 
+
  state_lore_initials.223: "ДОР"
  state_lore_name.223: "Дортмунд"
  state_lore_desc.223: "Sitting on the banks of the Emscher and Ruhr rivers, the city of Dortmund is the administrative, commercial, and cultural center of the Ruhr. Despite being destroyed and reconstructed several times during the Middle Ages, Dortmund became a major transportation and industrial center thanks to coal and iron-ore mining development.\n\nSteel, machinery, electronic equipment, motor vehicles, coal, and beer are the main economic activities that keep the city running. The historical heritage of the capital of the Ruhr cannot be understated, with four almost intact medieval churches, four moated castles, and the ruins of Saxon and Carolingian fortresses."
- 
+
  state_lore_initials.224: "ДЮС"
  state_lore_name.224: "Дюссельдорф"
  state_lore_desc.224: "Located at the confluence of the rivers Rhine and Düssel, Düsseldorf is one of the largest cities in Germany. The old home of the Counts of Berg is the center of the Rhine-Ruhr region and a financial and industrial hub with industries like iron, steel, chemicals, glass, and textiles. Nevertheless, the city is more well-known in the cultural aspect because of its vibrant nightlife, its active fashion scene, and its fairs and carnival parades."
- 
+
  state_lore_initials.225: "КЕЛ"
  state_lore_name.225: "Кельн"
  state_lore_desc.225: "Köln, so far from Germania and yet even further from Paris. Over the years, it has become the epicentre of a colossal struggle between two civilisations. The French, a caged beast barely restrained enough to be held in Western Europe and the German civilisation. A patchwork of duchies, electorates and Emperors all jostling for their own private slice of influence inside the asthmatic colossus of the Holy Roman Emperor. On the frontlines of this war, sits Köln. France, under the brutality of the Wehrmacht, has been subjugated so brutally and efficiently that the War has been won.\n\nThe frontlines have evaporated and the struggle ceases. But what is left in the ashes? Köln, even before the Reich's total victory in Europe, provided the crucial step that Hitler needed to take control of Germany. It was in the city of Köln that Hitler met with von Papen to foster a secret alliance to bring down von Schleicher's government.\n\nTo that, Hitler owes his thanks to the city."
- 
+
  state_lore_initials.226: "ШТУ"
  state_lore_name.226: "Штуґарт"
  state_lore_desc.226: "Stuttgart is one of the beating hearts of the Germany automotive industry - and by extension, its military-industrial complex. Situated on the banks of the Neckar, its prime location in Southern Germany and its historic status as the capital of the Kingdom of Württemberg made it a nexus for transport and manufacturing - a reputation cemented as the city became the birthplace of the Volkswagen Beetle and its military derivative, the Kübelwagen, as well as several of Germany's late-war super-heavy tank designs. While some of its industrial capacity has since decamped to Wolfsburg and other cities, Stuttgart remains home to instantly recognizable German industrial brands such as Porsche and Daimler-Benz - and to the thousands of laborers, free or otherwise, required to run their colossal factories."
- 
+
  state_lore_initials.227: "ВІД"
  state_lore_name.227: "Відень"
  state_lore_desc.227: "There was a time, long ago, when Wien was the hierarchy of an entire continent. A time where Wien was the inevitable meeting point of all Empires seeking their fortune in the battlegrounds of Central Europe. A time where Austria was independent. That time is gone, never to return. What Suleiman, what Frederick and what Napoleon could not do, one of their own countrymen has done. They have stripped Austria of its sovereignty and its pride and absorbed it in its entirety.\n\nThe Anschluss of 1938 made sure that Austria would become one with its brother nation, but it was the totality of German victory in Europe that ensured that no state could ever rise from the fractured Gaus and Wehrkreis that litter the former nation. Time, alongside gargantuan propagandic efforts, has beat the German identity so deeply into the souls of Wien's citizens, that the only thing that the next generation will know is Germany.\n\nIn the minds of the Austrian people, there is no such thing as Austria."
- 
+
  state_lore_initials.228: "ЛПЦ"
  state_lore_name.228: "Лейпціг"
  state_lore_desc.228: "Sitting at the southernmost edges of the Northern Lowland, 160 kilometres from Berlin, Leipzig has long been one of the most important cities in Germany. Since the days of the Holy Roman Empire, the grand Messestadt has been a center for trade and culture, known for its fairs and music.\n\nIt is precisely due to this that Germany was able to save itself from economic ruin in the early days of the Reich, thanks to the city's trade fair and the leverage it brought over countries such as Rumania and Bulgaria.\n\nAnd so, Leipzig continues to be a center for trade and a tool of economic power for the Reich, as it has done so for Millenia."
- 
+
  state_lore_initials.229: "ДРЕ"
  state_lore_name.229: "Дрезден"
  state_lore_desc.229: "The capital of the Reichsgau of Saxony remains a center of industry and culture in the Reich, with the Zwinger Palace, the Dresden Frauenkirche, and Semperoper opera house remaining untouched by the ravages of time. Around the city center, precision factories for vehicles, precision optics, and medical devices mark Dresden as one of the great industrial centers of Eastern Germany proper - supplying a garrison force that keeps a steady watch on the eastern borders of the Reich."
- 
+
  state_lore_initials.230: "ДАН"
  state_lore_name.230: "Данциґ"
  state_lore_desc.230: "The first attack of Nazi Germany's war machines was against not a country, but a city made independent by circumstance after the First World War. Sitting on a namesake bay, Danzig had been separately founded and defined by Polish and German roots. Its Senate overrun by the NSDAP in 1933, the city would begin to infringe upon the rights of its Polish and Jewish inhabitants, and would ultimately be annexed by Germany in the first days of the Second World War.\n\nWith its return affirmed by the passage of decades, the city now stands as a staunchly German city, built around shipbuilding and trade. It looks ahead to the open sea, for behind it lays the countless innocent lives lost through pogroms and genocides in Germania's pursuit for supposed racial superiority."
- 
+
  state_lore_initials.231: "ВРУ"
  state_lore_name.231: "Вреслау"
  state_lore_desc.231: "From the Romans, to the Bohemians, to the Poles, to the Hungarians, to Austrians, and finally to the Prussians, Breslau is a city of many names that has been passed around many nations. The largest city east of Germania, Breslau has long served as an important railway hub to the East and as the industrial center of Silesia.\n\nMany camps, of both the forced labor and extermination type, surround the ancient city. It serves and has served as a stronghold of National Socialism, a bastion of NSDAP support even before they came to power. Millions have been worked to death by the conglomerates all around Breslau, and yet the residents cannot and will not bat an eye.\n\nBreslau, a city known for its long, storied history and multicultural heritage, has been utterly subsumed by the monolith of National Socialism. It is a tombstone for the East, with millions of Slavs and their cultures buried underneath the city."
- 
+
  state_lore_initials.232: "ЛДЗ"
  state_lore_name.232: "Лодзинськ"
  state_lore_desc.232: "If one glances at Litzmannstadt today, it may appear as an average German city. Its people are German, by a vast majority. Its signs are written in Gothic font, and its walls are plastered with banal nationalist slogans. Even its name comes from a German general, Karl Litzmann, who occupied the region a half-century prior.\n\nBut the facade is thin. Signs of the hundreds of thousands of Poles who lay dead or deported remain etched in the walls, too numerous to ever plaster over completely. Their prayers and accusations remain, preserved and unanswered.\n\nA small number of Poles remain in Litzmannstadt, a class of servants to be abused. They look at the street signs, the banners, the people, and see it is no longer their own. No longer named for its own people, but for the man who conquered them."
- 
+
  state_lore_initials.233: "ГАН"
  state_lore_name.233: "Ганновер"
  state_lore_desc.233: "Hannover - situated at a critical road and river junction in Northern Germany, connecting the maritime cities of the Hanseatic League with overland routes to the Low Countries and the eastern German states - remains a critical center of commerce and intermediate industry in the Reich. Oil, rubber, and chemical factories dot the horizon over a city known for its patronage of intellectual pursuits and higher research - with its past linkages to the German Jewish community and Great Britain consigned to the dustbin of history."
- 
+
  state_lore_initials.234: "КОН"
  state_lore_name.234: "Кьоніґсберґ"
  state_lore_desc.234: "The traditional heartland of Prussia, Germany would be almost unrecognisable if it wasn't for the winding spires and paradoxical bridges of Königsberg. During the dark days of Napoleon's rampage across Europe, Königsberg provided a vital shelter for King Frederick William III during the French occupation of Prussia. Just as it served then, and just as it served during the days of the Great Elector, under the Reich, Königsberg serves as the fulcrum that separates Eastern Europe from the Reich's Imperial heartland.\n\nAdorned with statues and monuments to Hitler's savage subjugation of Eastern Europe, there seldom lies a street that does not hold Hitler's visage. Each detail, lovingly crafted by a Party sycophant to portray the Führer as the neo-Alexandrian demigod that forty years of propaganda spent building up.\n\nWhen Hitler dies, he will find he is much more like Alexander than he realises."
@@ -1043,13 +1043,13 @@
  state_lore_desc.309: "[Statelore_Get_santa_cruz_desc]"
  state_lore_desc.309_normal: "A few decades ago Santa Cruz de la Sierra was a poor rural backwater, a hellhole right in the middle of one of the worst areas to live in Bolivia. To the north and east there sat the swampy, disease-ridden Llanos; to the south, the hellscape that is the Chaco. This would have been the case forever, had large reserves of oil not been discovered in the area.\n\nSanta Cruz's importance exploded seemingly overnight. It became the centre of the Chaco dispute, and Bolivia and Paraguay fought a war over it. The result was that the city became independent under Paraguayan supervision. Since then, everything has looked up.\n\nThe city has seen a complete change, and an expansion in all possible directions. Windfall profits have funded large projects of urbanization and infrastructure, with industrial expansion following close on their heels. Anti-flooding mechanisms, massive irrigation projects, new railways, bridges, and highways—the city is forever changed. On seeing the changed face of their hometown, those that lived in the old backwater that was once Santa Cruz de la Sierra would swear that they were looking at a different, utopian city.\n\nNeedless to say, Santa Cruz de la Sierra now enjoys high standards of living, with an economic and population boom that seems to have no end in sight, and it is one of the fastest-growing urban areas in Latin America."
  state_lore_desc.309_bolivia: "A few decades ago Santa Cruz de la Sierra was a poor rural backwater, a hellhole right in the middle of one of the worst areas to live in Bolivia. To the north and east there sat the swampy, disease-ridden Llanos; to the south, the hellscape that is the Chaco. This would've been the case forever, had large reserves of oil not been discovered in the area.\n\nSanta Cruz's importance exploded seemingly overnight. It became the centre of the Chaco dispute, and Bolivia and Paraguay fought a war over it, which Bolivia lost. The result was that the city became independent under Paraguayan supervision, for a time.\n\nDuring that period, the city saw a complete change, and an expansion in all possible directions. Windfall profits funded large projects of urbanization and infrastructure, with industrial expansion following close on their heels. Santa Cruz de la Sierra enjoyed high standards of living, with an economic and population boom that seemed to have no end in sight, and it was one of the fastest-growing urban centers in Latin America.\n\nWill that change, now that the Bolivian government has restored control over its wayward city? No. The oil is still there, after all, even if La Paz imposes draconian taxes on its extraction. Even if Santa Cruz is no longer independent, it will have significant autonomy. Even if Santa Cruz is not master in its own house, it holds great influence over all of Bolivia. So it should be—Santa Cruz de la Sierra now sits as the richest city of Bolivia. There is no reason for this to change; its growth shall continue."
- 
+
  state_lore_initials.310: "БЛЗ"
  state_lore_name.310: "Беліз"
  state_lore_desc.310: "[Statelore_Get_belize_city_desc]"
  state_lore_desc.310_old: "Belize City, what was once the bustling historical capital of British Honduras, now lies torn asunder. When Hurricane Hattie tore through the city in 1961, it was devastating to Belize and her people, with 70% of its buildings being ripped from the earth and reduced to rubble. Whilst reconstruction efforts to bring the city to its former glory are being boldly pursued by many local authorities, the process is long and laborious. As the revival of Belize City trundles on, the National Assembly of Belize debates as to whether it will remain in its ancestral home, or to set its eyes elsewhere."
  state_lore_desc.310_new: "Like a phoenix from the ashes, the historical capital of Belize is back, and better than ever. The historical capital and economic center of Belize, the city lies as a shining jewel of Mesoamerican ingenuity and endurance in the face of nature itself. Despite the major diplomatic presence in the city, as it lies as the historical capital of the nation, the National Assembly had agreed to move elsewhere, so that it may exist unimpugned by the tarries of day-to-day politics."
- 
+
  state_lore_initials.311: "БМП"
  state_lore_name.311: "Бельмопан"
  state_lore_desc.311: "Belize exists as a nation constantly on the firing line of natural disaster after natural disaster. As such, it would make precious little sense to keep the political elite of the country on the frontline. For this very reason, Belmopan was constructed as Belize's new capital city, so that the nation may be governed even if a Hurricane were to ravage Belize City as it did with Hattie in 1961. Being a relatively small and slow city, the Parliament has taken to their new city above the sea with gusto, seeing it as a testament to the ingenuity of the Belizean people."
@@ -1067,8 +1067,8 @@
  state_lore_desc.314: "Situated at the meeting point between the Rivers Ouse and Foss, York has seen settlement since the Stone age. Named Eboracum by the Romans, Jórvík by the Norsemen and Everwic by the Normans, York has felt the mark of foreign conquerors beyond count. For York, the Germans are simply the latest in a long line.\n\nThe pre-war years had seen the city eclipsed in prominence by Leeds and Hull, kept largely relevant by its railways and confectionaries. Unlike Hull, York was relatively lightly touched by the bombs of the blitz and the post-war years have seen those railways expanded by the keen interest of Krupp Thyssen AG. From this junction, York remains a key connection to places further north, York station being a vital stopping point between London and the Scottish border.\n\nThe walls of York tell a story, one of empires come and gone. Krupp logos may dot the city between its beautiful architecture today, but so too did Roman standards and Norman banners. Empires may come to York, but so do they go."
 
  state_lore_initials.315: "СХС"
- state_lore_desc.315: "The Refuge of Freedom, the Guardian of the Republic. The sleepy collection of missions and Presidios on the Rio Grande found greatness handed to them in the fires of the French Intervention, where Benito Juarez led the Republic in its bitter struggle against foreign tyranny. As time went on, the crucial intersection of America and Mexico grew prosperous, but still remained the haven of freedom fighters such as Madero, Carranza, and Villa, who placed a premium on the city's symbolic, logistical, and economic importance.\n\nToday, Juarez is looking brighter and brighter. The border industrialization program brings American companies and jobs across the river. The city has undergone a beautification program with new neo-colonial architecture. And thousands of Mexican migrants and American tourists come to this rapidly growing city, a centerpiece of the north. With the economy booming and a rich history of defiance behind them, Juarez seems more and more like the vision of Mexico many dream it will be."
  state_lore_name.315: "Сьюдад-Хуарес"
+ state_lore_desc.315: "The Refuge of Freedom, the Guardian of the Republic. The sleepy collection of missions and Presidios on the Rio Grande found greatness handed to them in the fires of the French Intervention, where Benito Juarez led the Republic in its bitter struggle against foreign tyranny. As time went on, the crucial intersection of America and Mexico grew prosperous, but still remained the haven of freedom fighters such as Madero, Carranza, and Villa, who placed a premium on the city's symbolic, logistical, and economic importance.\n\nToday, Juarez is looking brighter and brighter. The border industrialization program brings American companies and jobs across the river. The city has undergone a beautification program with new neo-colonial architecture. And thousands of Mexican migrants and American tourists come to this rapidly growing city, a centerpiece of the north. With the economy booming and a rich history of defiance behind them, Juarez seems more and more like the vision of Mexico many dream it will be."
 
  state_lore_initials.316: "ТРО"
  state_lore_name.316: "Торреон"
@@ -1081,7 +1081,7 @@
  state_lore_initials.318: "РЕЙ"
  state_lore_name.318: "Рейноса"
  state_lore_desc.318: "For a few years as the Northern Blockade squeezed the Southern United States, the north of Tamaulipas seemed the world to the State of Texas. Today, the blockade is gone and whatever issue the Americans had has been somewhat resolved, but once again Reynosa and its nearby cities are the gateway to the world.\n\nRaw silver and coal from Coahuila to Nuevo Laredo. Steel and automotive parts from Nuevo Leon to Reynosa. Cotton and Petrochemicals from Tamaulipas to Matamoros. All that and goods from the Sphere are brought to this region, and the American cities on the other side have goods and resources of their own to fairly trade. The mouth of the Rio Grande is a region of cultural diversity and economic growth found in few other places in the world, and so long as it remains in this spot it will remain such."
- 
+
  state_lore_initials.319: "КПЕ"
  state_lore_name.319: "Кампече"
  state_lore_desc.319: "Nothing much changes in the small city of San Francisco de Campeche. An early focus of Spanish colonization, the city maintains an astonishing amount of colonial era architecture, from the fortifications to the historic churches to the Andalusian and Carrigan inspired homes. The city is also surrounded by lush, untouched jungle. Many Mayan and pre-Columbian ruins are also within a short distance, making the city a gem for tourists who want to see the rich history of the Yucatan.\n\nUnfortunately, the stagnation of the area is only good for sightseeing. Many residents here are still stuck in the coffee industry. As has been for hundreds of years they work to the bone to send the fruits of their labor to lands they will never see or visit, paid a pittance of their worth. Will Campeche remain the slowly crumbling colonial era construction it has always been? Some want to restore the city, while others want to tear it down..."
@@ -1239,7 +1239,7 @@
  state_lore_initials.346: "ТАМ"
  state_lore_name.346: "Тампіко"
  state_lore_desc.346: "On the coast of Tamaulipas lies one of the major cities that make the state, Tampico. Dating back as far as the 1520s with its status as a port, it wasn't until 1823 in which it was officially founded as Santa Anna de Tampico. It was an important center of distribution for the independent Mexico, with it housing the last great battle of the war for independence six years later. It was with Mexico's victory here that stopped any notion of a Spanish Reconquista, unfortunately for Tampico, fate had other plans. All growth of the city came to a screeching halt as the French occupation butchered any chance for the port-city to become anything greater.\n\nSo it was left there, scarred by the occupation, decades passed before any effort was put back into Tampico. It wasn't until the turn of the century did the city have an opportunity to grow, with petroleum fueling its return. It didn't take long for it to come under threat again, a small battle took place against the United States in 1914, escalating to the American invasion of Veracruz. Then in 1920, it was captured again by the forces of General Obregon with Tampico recovering miraculously from it. The city became one of pioneers, being at the forefront of several industries such as aviation and even hosting Mexico's first Coca Cola plant."
- 
+
  state_lore_initials.347: "МЛЯ"
  state_lore_name.347: "Морелія"
  state_lore_desc.347: "The city of Morelia is nestled within mountains just beside the Tierra Caliente, a low-altitude region of Mexico known for its hot climate. Founded by conquistadors making their way westward in 1541, over the centuries it slowly became a hub of modernization. The city reached its peak in prosperity and importance in the late 19th century, but this importance would be shattered by the conflagrations of the early 20th century. The city was taken by Maderistas in 1911, but by 1914 the city had fallen to the military dictatorship. The city was sacked and burned, precipitating the city's gradual decline. Morelia remained a source of conflict after the end of the Revolution. During the Cristero War, the city was a hot spot where Cristero forces fought the Federal Army in endless clashes.\n\nDespite its relative decline, the city remains a land of historic importance. With a large student population, there are already stirrings of a youth movement beginning here in Morelia. As the disillusioned young grow, it remains to be seen whether conflict will remain forever a part of Morelia's history."
@@ -1259,10 +1259,6 @@
  state_lore_initials.351: "ЛАП"
  state_lore_name.351: "Ла-Пас"
  state_lore_desc.351: "Established in 1535, La Paz is the largest city and capital of the territory of Southern Baja California. The city itself is relatively flat, and has prospered thanks to its position on the coast of the Gulf of Cortes—to which the city owes its existence. For much of Mexico's history, the city has been largely unremarkable, living through the ups and downs of Mexican history much like any other. By the 1950s, however, the city saw a remarkable shift as a wave of prosperity and growth transformed the once backwater city lying on a sparsely populated peninsula into a hub of commerce and tourism.\n\nLa Paz now stands as a testament to the success of the Mexican Miracle, a symbol of prosperity and progress for the Mexican people. It is also a symbol of the growing power of the Baja California Peninsula, perhaps heralding a new strength for the once forgotten people of this far northwestern territory."
-
- state_lore_initials.352: "ТЛХ"
- state_lore_name.352: "Тласкала де Хікотенкатль"
- state_lore_desc.352: "Заповнювач"
 
  state_lore_initials.353: "СДО"
  state_lore_name.353: "Сьюдад Обрегон"
@@ -1288,15 +1284,20 @@
  state_lore_initials.358: "КНЯ"
  state_lore_name.358: "Конья"
  state_lore_desc.358: "The city that once played host to the Seleucids, to Mevlânâ Celâleddîn-i Rûmî, and to Nasreddin Hoca is today the breadbasket of the Turkish nation as the wide plains of what was once known as Iconium soak up the benefits of Atatürk's extensive rural revitalisation programs.\n\nYet Konya has not modernised as completely as Atatürk and his heirs might have wanted. Due to the influence of the Mevlânâ, his heirs, and countless other clergy that called Konya their home over the centuries, Islam has deep roots in Konya. As a result, the values of the Turkish revolution have a hard time penetrating the many conservative towns and villages that surround Konya."
- 
+
  state_lore_initials.359: "БУР"
  state_lore_name.359: "Бурса"
  state_lore_desc.359: "Once upon a time, Bursa was one of the first capitals of what became the Sublime Ottoman State. In those days, Bursa was known as Green Bursa, for the verdance of its landscape and the many parks and green spaces that popped up throughout the city.\n\nBut today if Karagöz and Hacivat peered around their hometown they would recognise less and less of it. The fume and ash of industrial growth is slowly killing the old natural beauty of the city, renaming it the Detroit of Turkey; at the same time, however, that same acrid smoke comes from factories that produce the stuff that makes Turkey and its citizens prosperous. As Turkey industrializes, it is likely that Bursa will become greyer as its people become wealthier."
- 
+
  state_lore_initials.360: "АДА"
  state_lore_name.360: "Адана"
  state_lore_desc.360: "Under the scorching sun of the Cilician Plain—known to its inhabitants as the Çukurova — there lies a city with potential somehow not yet exploited after how long it has been inhabited.\n\nBeing rich in minerals, hydroelectric power, agriculture, trade, and many other trappings of modern life, Adana could well become one of the greatest cities in the Mediterranean if these resources were someday to be harnessed. Since antiquity, Hitties, Greeks, Romans, Armenians, and more have all passed through the region, but the question of whether Adana is ever to reach its full potential lies in the hands of the Turks that live in it today."
- 
+
  state_lore_initials.361: "ДІЯ"
  state_lore_name.361: "Діярбакир"
  state_lore_desc.361: "Diyarbakır is the largest city in southeastern Anatolia. Its situation at a given time is also one of the most prominent indicators of the way the modern Turkish state interacts with ethnic minorities within its borders.\n\nBeing a Kurdish-majority urban center, and as a result the headquarters of the Fourth Inspectorate-General, it felt the first direct effects of Turkification as that Inspectorate-General did its work. New rail lines, roads, economic investment, and construction of schools, hospitals, and other services at a scale unheard of in Diyarbakır's history were joined by laws attempting to erase the local culture in favour of national unity—and a heavy military presence to enforce those laws."
+
+# ===== Рядки з UA, яких немає в EN (перенесено в кінець) =====
+ state_lore_initials.352: "ТЛХ"
+ state_lore_name.352: "Тласкала де Хікотенкатль"
+ state_lore_desc.352: "Заповнювач"

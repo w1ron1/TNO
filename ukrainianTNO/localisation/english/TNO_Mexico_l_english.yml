@@ -95,7 +95,7 @@ MEX_infantry_equipment_5:0 "DGIM FX-88"
 MEX_infantry_equipment_5_short:0 "DGIM FX-88"
 MEX_infantry_equipment_5_desc:0 "An evolution of the last generation of weapons, this series is built by the Dirección General de Industria Militar del Ejército to combat the growing mechanization of all aspects of warfare. More customizable than any that came before, this rifle can be built and rebuilt with additions which change its role in any given situation, making it more reliable and more precise in whatever mission is at hand."
 
-# Infantry anti tank #
+# Infantry anti-tank #
 MEX_anti_tank_equipment_0:0 "Carl-Gustaf Recoilless Rifle"
 MEX_anti_tank_equipment_0_short:0 "Carl-Gustaf Recoilless Rifle"
 
@@ -111,7 +111,7 @@ MEX_anti_tank_equipment_3_short:0 "MK 153 SMAW"
 MEX_anti_tank_equipment_4:0 "AT4"
 MEX_anti_tank_equipment_4_short:0 "AT4"
 
-# Infantry anti air #
+# Infantry anti-air #
 MEX_anti_air_shoulder_equipment_0:0 "Valquiria "
 MEX_anti_air_shoulder_equipment_0_short:0 "Valquiria "
 
@@ -128,20 +128,15 @@ MEX_motorized_equipment_0_desc:0 "During Britain's waning hours, these trucks pr
 
 MEX_motorized_equipment_1:0 "REO M35 6X6"
 MEX_motorized_equipment_1_short:0 "REO M35 6X6"
-MEX_motorized_equipment_1_desc:0 "Custom military variants of civilian trucks with military-only improvements, such as upgraded engines and hardened components tailored to survive the harsh conditions and demands of military operations."
 
 MEX_motorized_equipment_2:0 "Toyota Type 20"
 MEX_motorized_equipment_2_short:0 "Toyota Type 20"
-MEX_motorized_equipment_2_desc:0 "Specially designed vehicles, geared specifically for military usage, these vehicles feature a host of design choices based on lessons learned from recent wars, along with compatibility tweaks for use with other military equipment."
 
 MEX_motorized_equipment_3:0 "AM General M809"
 MEX_motorized_equipment_3_short:0 "AM General M809"
-MEX_motorized_equipment_3_desc:0 "These trucks were put through rigorous testing in order to maximize the endurance and lifespan of the vehicles, ensuring that they will not break down in the field even when pushed to the absolute limit."
 
 MEX_motorized_equipment_4:0 "Ural-4320"
 MEX_motorized_equipment_4_short:0 "Ural-4320"
-MEX_motorized_equipment_4_desc:0 "Motorized equipment with fairly significant armor and anti-landmine plating on the underside of the vehicle. Tried and tested to be able to tackle almost any terrain on the globe."
-
 # APC #
 MEX_APC_equipment_0:0 "M3 Half-Track"
 MEX_APC_equipment_0_short:0 "M3 Half-Track"
@@ -205,139 +200,111 @@ MEX_MBT_equipment_5_short:0 "DN-60"
 
 MEX_artillery_equipment_2:0 "M114 Howitzer"
 MEX_artillery_equipment_2_short:0 "M114 Howitzer"
-MEX_artillery_equipment_2_desc:0 "Light-weight artillery capable of being broken down for transport, making it possible to bring artillery support to areas previously difficult to reach."
 
 MEX_artillery_equipment_3:0 "M59 Howitzer"
 MEX_artillery_equipment_3_short:0 "M59 Howitzer"
-MEX_artillery_equipment_3_desc:0 "Light-weight artillery capable of being broken down for transport, making it possible to bring artillery support to areas previously difficult to reach."
 
 MEX_artillery_equipment_4:0 "M198 Howitzer"
 MEX_artillery_equipment_4_short:0 "M198 Howitzer"
-MEX_artillery_equipment_4_desc:0 "Light-weight artillery capable of being broken down for transport, making it possible to bring artillery support to areas previously difficult to reach."
 
 MEX_artillery_equipment_5:0 "M777 Howitzer"
 MEX_artillery_equipment_5_short:0 "M777 Howitzer"
-MEX_artillery_equipment_5_desc:0 "Light-weight artillery capable of being broken down for transport, making it possible to bring artillery support to areas previously difficult to reach."
 
-## Light Self-Propelled ##  
+## Light Self-Propelled ##
 MEX_IFV_artillery_equipment_1:0 "M44 Howitzer"
 MEX_IFV_artillery_equipment_1_short:0 "M44 Howitzer"
-MEX_IFV_artillery_equipment_1_desc:0 "Larger caliber rounds and better propellants are today's order in the post-war decade, even for self-propelled artillery chassis."
 MEX_IFV_artillery_chassis_1:0 "M44 Howitzer Chassis"
 
 MEX_IFV_artillery_equipment_2:0 "M108 Howitzer"
 MEX_IFV_artillery_equipment_2_short:0 "M108 Howitzer"
-MEX_IFV_artillery_equipment_2_desc:0 "Larger caliber rounds and better propellants are today's order in the post-war decade, even for self-propelled artillery chassis"
 MEX_IFV_artillery_chassis_2:0 "M108 Howitzer Chassis"
 
 MEX_IFV_artillery_equipment_3:0 "M107 SPG"
 MEX_IFV_artillery_equipment_3_short:0 "M107 SPG"
-MEX_IFV_artillery_equipment_3_desc:0 "Larger caliber rounds and better propellants are today's order in the post-war decade, even for self-propelled artillery chassis"
 MEX_IFV_artillery_chassis_3:0 "M107 SPG Chassis"
-   
+
 MEX_IFV_artillery_equipment_4:0 "M270 MLRS"
 MEX_IFV_artillery_equipment_4_short:0 "M270 MLRS"
-MEX_IFV_artillery_equipment_4_desc:0 "Larger caliber rounds and better propellants are today's order in the post-war decade, even for self-propelled artillery chassis"
 MEX_IFV_artillery_chassis_4:0 "M270 MLRS Chassis"
 
 MEX_IFV_artillery_equipment_5:0 "M270 IPDS MLRS"
 MEX_IFV_artillery_equipment_5_short:0 "M270 IPDS MLRS"
-MEX_IFV_artillery_equipment_5_desc:0 "Larger caliber rounds and better propellants are today's order in the post-war decade, even for self-propelled artillery chassis"
 MEX_IFV_artillery_chassis_5:0 "M270 IPDS MLRS Chassis"
 ## Light Self-Propelled ##
 
 ## Self-Propelled ##
 MEX_MBT_artillery_equipment_1:0 "M92 Howitzer"
 MEX_MBT_artillery_equipment_1_short:0 "M92 Howitzer"
-MEX_MBT_artillery_equipment_1_desc:0 "A large artillery piece mounted on a heavy chassis, these self-propelled guns carry a lot of firepower."
 MEX_MBT_artillery_chassis_1:0 "M92 Howitzer Chassis"
 
 MEX_MBT_artillery_equipment_2:0 "M109 Howitzer"
 MEX_MBT_artillery_equipment_2_short:0 "M109 Howitzer"
-MEX_MBT_artillery_equipment_2_desc:0 "A large artillery piece mounted on a heavy chassis, these self-propelled guns carry a lot of firepower."
 MEX_MBT_artillery_chassis_2:1 "M109 Howitzer Chassis"
 
 MEX_MBT_artillery_equipment_3:0 "M109A2 Howitzer"
 MEX_MBT_artillery_equipment_3_short:0 "M109A2 Howitzer"
-MEX_MBT_artillery_equipment_3_desc:0 "A large artillery piece mounted on a heavy chassis, these self-propelled guns carry a lot of firepower."
 MEX_MBT_artillery_chassis_3:1 "M109A2 Howitzer"
 
 MEX_MBT_artillery_equipment_4:0 "M109A4 Howitzer"
 MEX_MBT_artillery_equipment_4_short:0 "M109A4 Howitzer"
-MEX_MBT_artillery_equipment_4_desc:0 "A large artillery piece mounted on a heavy chassis, these self-propelled guns carry a lot of firepower."
 MEX_MBT_artillery_chassis_4:1 "M109A4 Howitzer Chassis"
 
 MEX_MBT_artillery_equipment_5:0 "M109A6 Howitzer"
 MEX_MBT_artillery_equipment_5_short:0 "M109A6 Howitzer"
-MEX_MBT_artillery_equipment_5_desc:0 "A large artillery piece mounted on a heavy chassis, these self-propelled guns carry a lot of firepower."
 MEX_MBT_artillery_chassis_5:1 "M109A6 Howitzer Chassis"
   ## Self-Propelled ##
 
-# Anti air #
+# Anti-Air #
 MEX_anti_air_equipment_1:0 "Bofors 40 mm Automatic Gun L/60"
 MEX_anti_air_equipment_1_short:0 "Bofors 40mm Gun"
-MEX_anti_air_equipment_1_desc:0 "The rapidly changing situation above the ground meant that anti-air guns needed to be able to move quickly from one place to another. Towed anti air made this possible."
 
 MEX_anti_air_equipment_2:0 "Cascada"
 MEX_anti_air_equipment_2_short:0 "Cascada"
-MEX_anti_air_equipment_2_desc:0 "The rapidly changing situation above the ground meant that anti-air guns needed to be able to move quickly from one place to another. Towed anti air made this possible."
 
 MEX_anti_air_equipment_3:0 "MIM-23 Hawk"
 MEX_anti_air_equipment_3_short:0 "MIM-23 Hawk"
-MEX_anti_air_equipment_3_desc:0 "The rapidly changing situation above the ground meant that anti-air guns needed to be able to move quickly from one place to another. Towed anti air made this possible."
 
 MEX_anti_air_equipment_4:0 "MIM-104 Patriot"
 MEX_anti_air_equipment_4_short:0 "MIM-104 Patriot"
-MEX_anti_air_equipment_4_desc:1 "The rapidly changing situation above the ground meant that anti-air guns needed to be able to move quickly from one place to another. Towed anti air made this possible."
 
 MEX_IFV_aa_equipment_1:0 "M16 MGMC"
 MEX_IFV_aa_equipment_1_short:0 "M16 MGMC"
-MEX_IFV_aa_equipment_1_desc:0 "With the mobile warfare doctrine fully adopted by most nations worldwide, it's only natural that artillery and support pieces have been adapted. Light and powerful, self-propelled anti-air batteries can protect the army from any airborne peril as it advances or retreats."
 MEX_IFV_aa_chassis_1:0 "M16 MGMC Chassis"
 
 MEX_IFV_aa_equipment_2:0 "M42 Duster"
 MEX_IFV_aa_equipment_2_short:0 "M42 Duster"
-MEX_IFV_aa_equipment_2_desc:0 "With the mobile warfare doctrine fully adopted by most nations worldwide, it's only natural that artillery and support pieces have been adapted. Light and powerful, self-propelled anti-air batteries can protect the army from any airborne peril as it advances or retreats."
 MEX_IFV_aa_chassis_2:0 "M42 Duster Chassis"
 
 MEX_IFV_aa_equipment_3:0 "M163 VADS"
 MEX_IFV_aa_equipment_3_short:0 "M163 VADS"
-MEX_IFV_aa_equipment_3_desc:0 "With the mobile warfare doctrine fully adopted by most nations worldwide, it's only natural that artillery and support pieces have been adapted. Light and powerful, self-propelled anti-air batteries can protect the army from any airborne peril as it advances or retreats."
 MEX_IFV_aa_chassis_3:0 "M163 VADS Chassis"
 
 MEX_IFV_aa_equipment_4:0 "M163A2 PIVADS"
 MEX_IFV_aa_equipment_4_short:0 "M163A2 PIVADS"
-MEX_IFV_aa_equipment_4_desc:0 "With the mobile warfare doctrine fully adopted by most nations worldwide, it's only natural that artillery and support pieces have been adapted. Light and powerful, self-propelled anti-air batteries can protect the army from any airborne peril as it advances or retreats."
 MEX_IFV_aa_chassis_4:0 "M163A2 PIVADS Chassis"
 
 MEX_IFV_aa_equipment_5:0 "M1097 Avenger"
 MEX_IFV_aa_equipment_5_short:0 "M1097 Avenger"
-MEX_IFV_aa_equipment_5_desc:0 "With the mobile warfare doctrine fully adopted by most nations worldwide, it's only natural that artillery and support pieces have been adapted. Light and powerful, self-propelled anti-air batteries can protect the army from any airborne peril as it advances or retreats."
 MEX_IFV_aa_chassis_5:0 "M1097 Avenger Chassis"
 
 MEX_MBT_aa_equipment_1:0 "M19 MGMC"
 MEX_MBT_aa_equipment_1_short:0 "M19 MGMC"
-MEX_MBT_aa_equipment_1_desc:0 "Heavy anti-air batteries are perfect to protect the army from enemy bombers or other heavy aircraft with their powerful payload. No longer towed or fixed into place, they are now self propelled for higher autonomy and mobility."
 MEX_MBT_aa_chassis_1:0 "M19 MGMC Chassis"
 
 MEX_MBT_aa_equipment_2:0 "M249 Vigilante"
 MEX_MBT_aa_equipment_2_short:0 "M249 Vigilante"
-MEX_MBT_aa_equipment_2_desc:0 "Heavy anti-air batteries are perfect to protect the army from enemy bombers or other heavy aircraft with their powerful payload. No longer towed or fixed into place, they are now self propelled for higher autonomy and mobility."
 MEX_MBT_aa_chassis_2:1 "M249 Vigilante Chassis"
 
 MEX_MBT_aa_equipment_3:0 "MIM-72 Chaparral"
 MEX_MBT_aa_equipment_3_short:0 "MIM-72 Chaparral"
-MEX_MBT_aa_equipment_3_desc:0 "Heavy anti-air batteries are perfect to protect the army from enemy bombers or other heavy aircraft with their powerful payload. No longer towed or fixed into place, they are now self propelled for higher autonomy and mobility."
 MEX_MBT_aa_chassis_3:1 "MIM-72 Chaparral Chassis"
 
 MEX_MBT_aa_equipment_4:0 "M247 DIVAD"
 MEX_MBT_aa_equipment_4_short:0 "M247 DIVAD"
-MEX_MBT_aa_equipment_4_desc:0 "Heavy anti-air batteries are perfect to protect the army from enemy bombers or other heavy aircraft with their powerful payload. No longer towed or fixed into place, they are now self propelled for higher autonomy and mobility."
 MEX_MBT_aa_chassis_4:1 "M247 DIVAD Chassis"
 
 MEX_MBT_aa_equipment_5:0 "M6 Linebacker"
 MEX_MBT_aa_equipment_5_short:0 "M6 Linebacker"
-MEX_MBT_aa_equipment_5_desc:0 "Heavy anti-air batteries are perfect to protect the army from enemy bombers or other heavy aircraft with their powerful payload. No longer towed or fixed into place, they are now self propelled for higher autonomy and mobility."
 MEX_MBT_aa_chassis_5:1 "M6 Linebacker Chassis"
 
 # Armored Car #
@@ -390,6 +357,18 @@ MEX_ship_hull_light_1_short:0 "Guanajuato class"
 
 MEX_ship_hull_light_2:0 "Quetzalcoatl class"
 MEX_ship_hull_light_2_short:0 "Quetzalcoatl class"
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Helicopters #
 MEX_helicopter_equipment_0:0 "Sikorsky R-4"
@@ -480,14 +459,6 @@ MEX_jet_CAS_equipment_2_short:0 "Northrop F-5"
 MEX_jet_CAS_equipment_3:0 "Northrop A-9 Nomad II"
 MEX_jet_CAS_equipment_3_short:0 "Northrop A-9 Nomad II"
 
-MEX_light_stealth_equipment_1:0 "F-19 Spider"
-MEX_light_stealth_equipment_1_short:0 "F-19 Spider"
-
-MEX_light_stealth_equipment_2:0 "F-22A Raptor"
-MEX_light_stealth_equipment_2_short:0 "F-22A Raptor"
-
-MEX_jet_interceptor_equipment_0:0 "Northrop P-61 Black Widow"
-MEX_jet_interceptor_equipment_0_short:0 "Northrop P-61 Black Widow"
 
 MEX_jet_interceptor_equipment_1:0 "Convair F-102 Delta Dagger"
 MEX_jet_interceptor_equipment_1_short:0 "Convair F-102 Delta Dagger"
@@ -527,31 +498,24 @@ MEX_jet_tac_bomber_equipment_5:0 "McDonnell Douglas F-15E Strike Eagle "
 MEX_jet_tac_bomber_equipment_5_short:0 "F-15E Strike Eagle "
 
 MEX_strat_bomber_equipment_0:0 "Boeing B-17 Flying Fortress "
-MEX_strat_bomber_equipment_0_desc:0 "While highly outdated, many pre-WWII bomber designs can be pulled out of mothballs to create relatively reliable propeller-driven strategic bombers. They will serve well in a pinch if no other options are available."
 MEX_strat_bomber_equipment_0_short:0 "Boeing B-17 Flying Fortress "
- 
+
 MEX_strat_bomber_equipment_1:0 "Boeing B-29 Superfortress "
-MEX_strat_bomber_equipment_1_desc:0 "The strategic bomber saw much improvement during World War II. As fighters improved, so did the armament of our bombers. Larger engines also allow us to load even more ordinance and fuel into these massive machines. Despite how outdated they are, these old beasts can still pack a punch if needed."
 MEX_strat_bomber_equipment_1_short:0 "Boeing B-29 Superfortress "
-  
+
 MEX_jet_strat_bomber_equipment_1:0 "Convair B-36 Peacemaker "
-MEX_jet_strat_bomber_equipment_1_desc:0 "The addition of jet engines to our strategic bombers opens up vast opportunities. Our bombers now carry more, fly faster, and are more equipped than they have ever been. With a number of other improvements, these bombers can rain tons of destruction on cities thousands of kilometers away."
 MEX_jet_strat_bomber_equipment_1_short:0 "Convair B-36 Peacemaker "
-  
+
 MEX_jet_strat_bomber_equipment_2:0 "Boeing B-52 Stratofortress "
-MEX_jet_strat_bomber_equipment_2_desc:0 "Our newest generation of strategic bombers will have to adapt to the new and varied requirements of aerial warfare. This model will have improved range and speed, and its payload delivery will be substantially expanded in order to destroy targets with brutal effectiveness."
 MEX_jet_strat_bomber_equipment_2_short:0 "Boeing B-52 Stratofortress "
- 
+
 MEX_jet_strat_bomber_equipment_3:0 "North American B-70 Valkyrie "
-MEX_jet_strat_bomber_equipment_3_desc:0 "The development of large-scale aircraft frames and the expansion of existing turboprop engine designs will enable us to fly planes as intercontinental as our ballistic payload. More importantly, it will enable us to reduce dependence on our allies' airbases - and keep our planes aloft for longer durations."
 MEX_jet_strat_bomber_equipment_3_short:0 "North American B-70 Valkyrie "
-  
+
 MEX_jet_strat_bomber_equipment_4:0 "Rockwell B-1A Lancer"
-MEX_jet_strat_bomber_equipment_4_desc:0 "The sweep-wing design: good for automated missiles - and now strategic bombers will use it to avoid enemy radar and anti-aircraft defenses. With advanced missile targeting systems in place, the latest generation of bombers promises a truly strategic leapfrog of conventional enemy air power - and a greater range, and effectiveness, than ever."
 MEX_jet_strat_bomber_equipment_4_short:0 "Rockwell B-1A Lancer"
 
 MEX_jet_strat_bomber_equipment_5:0 "Rockwell B-1B Lancer"
-MEX_jet_strat_bomber_equipment_5_desc:0 "The newest plane in our arsenal is more deadly than any plane before it. With a fully functional radar system, an improved shape, additional defensive countermeasures, and an awe-inspiring carrying capacity, there is no doubt that this is the masterpiece of our heavy aircraft."
 MEX_jet_strat_bomber_equipment_5_short:0 "Rockwell B-1B Lancer"
 
 MEX_transport_plane_equipment_1:0 "Douglas C-47 Skymaster "
@@ -575,52 +539,25 @@ MEX_transport_plane_equipment_6_short:0 "Lockheed C-5B Galaxy "
 MEX_transport_plane_equipment_7:0 "Boeing C-17 Globemaster III" 
 MEX_transport_plane_equipment_7_short:0 "Boeing C-17 Globemaster III"
 
-MEX_tac_stealth_equipment_1:0 "Lockheed F-117 Night Hawk"
-MEX_tac_stealth_equipment_1_desc:0 "Using a combination of reduced acoustic, infrared, visual, and radar signatures to avoid detection, these tactical bombers are designed as supporting aircraft in areas with dense anti-aircraft defenses."  
-MEX_tac_stealth_equipment_1_short:0 "Lockheed F-117 Night Hawk"
-
-MEX_tac_stealth_equipment_2:0 "Lockheed F-117B Night Hawk"
-MEX_tac_stealth_equipment_2_desc:0 "Various improvements to the methods of concealment has made this aircraft more versatile and more effective in executing precision strikes against targets that possess greater anti-aircraft measures."
-MEX_tac_stealth_equipment_2_short:0 "Lockheed F-117B Night Hawk"
-
-MEX_strat_stealth_equipment_1:0 "A-12 Avenger II"
-MEX_strat_stealth_equipment_1_desc:0 "While the reputation of Strategic Air Bombers is certainly not one of subtlety and stealth, the time has come to make it possible. With prototypes of radar jamming systems and resistant designs already showing promise, we have a chance to build a fleet of invisible and undetectable planes to strike terror into the hearts of our enemies."
-MEX_strat_stealth_equipment_1_short:0 "A-12 Avenger II"
-
-MEX_strat_stealth_equipment_2:0 "Northrop Grumman B-2 Spirit "
-MEX_strat_stealth_equipment_2_desc:0 "The bomber that may fly over the enemy's capital, sight unseen, until it drops its payload and dispersals back into the darkness has been long regarded as science fiction myth. Until now, that is."
-MEX_strat_stealth_equipment_2_short:0 "Northrop Grumman B-2 Spirit "
-
 MEX_scout_plane_equipment_1:0 "Boeing RB-29"
-MEX_scout_plane_equipment_1_desc:0 "Gathering intelligence on enemy troop movements and providing reports of enemy naval deployments has been the original mission for airplanes since their first deployment in the First World War."
 
 MEX_scout_plane_equipment_2:0 "Convair RB-36D"
-MEX_scout_plane_equipment_2_desc:0 "By bringing our spy planes into the jet age, we will improve their survivability and capabilities."
 
 MEX_scout_plane_equipment_3:0 "Lockheed U-2"
-MEX_scout_plane_equipment_3_desc:0 "By developing dedicated planes for aerial surveillance and long-range reconnaissance, we ensure that we gain and maintain an accurate picture of our opponent's intentions and capabilities."
 
 MEX_scout_plane_equipment_4:0 "Lockheed SR-71 Blackbird "
-MEX_scout_plane_equipment_4_desc:0 "A plane developed specifically for photo reconnaissance. Relies primarily on speed and stealth to survive and will lose in any stand-up fight."
+
+## Plot Tracker
+
 
 ############################################
 ######
-###### PARTIES / COUNTRY NAMES
+###### PARTIES
 ######
 ############################################
-MEX: "United Mexican States"
-MEX_DEF: "the United Mexican States"
-MEX_ADJ: "Mexican"
-
-MEX_ssexico: "United SSexican States"
-MEX_ssexico_DEF: "the United SSexican States"
-MEX_ssexico_ADG: "SSexican"
 
 # Parties
-MEX_ultramilitarism_party:0 "-"
-MEX_ultramilitarism_long:0 "-"
 MEX_national_socialism_party:0 "-"
-MEX_national_socialism_long:0 "-"
 
 MEX_fascism_party:0 "UNS"
 MEX_fascism_party_long:0 "Unión Nacional Sinarquista"
@@ -750,6 +687,8 @@ MEX_Rigoberto_Briseno: "Rigoberto Otal Briseño"
 MEX_Manuel_Araico: "Manuel Zermeño Araico"
 MEX_Miguel_Gomez_Ortega: "Miguel Ángel Gómez Ortega"
 
+# Air
+
 ########################
 ### NATSPIRITS
 ########################
@@ -813,7 +752,6 @@ MEX_the_kabuki_effect_effects: "The Kabuki Effect"
 MEX_The_Kabuki_Effect:0 "The Kabuki Effect"
 MEX_The_Kabuki_Effect_desc:0 "Stability: [?MEX_the_kabuki_effect_effects_array^0|+=2%]\nGDP Growth: [?MEX_the_kabuki_effect_effects_array^2|=+%%]\nCivilian Spending Factor: [?MEX_the_kabuki_effect_effects_array^1|-=2%]\nPoverty Monthly Change: [?MEX_the_kabuki_effect_effects_array^3|=+]\nMonthly §KStimulation§!: [?MEX_the_kabuki_effect_effects_array^4|=+%%]\n--------------\nThe ruthless, cutthroat business scene of Japan has turned the destruction of Yasuda into the worst economic crisis in recent memory. And as Japan falls, so do its many subsidiaries that breathed life into the Mexican Miracle and fanned it to a mighty flame. The Mexican Miracle has taken a hit, but with careful planning, we can keep it in the game."
 MEX_The_Kabuki_Effect_2:0 "The Kabuki Effect"
-Stability: "[?MEX_the_kabuki_effect_effects_array^0|+=2%]\nGDP Growth: [?MEX_the_kabuki_effect_effects_array^2|=+%%]\nCivilian Spending Factor: [?MEX_the_kabuki_effect_effects_array^1|-=2%]\nPoverty Monthly Change: [?MEX_the_kabuki_effect_effects_array^3|=+]\nMonthly §KStimulation§!: [?MEX_the_kabuki_effect_effects_array^4|=+%%]\n--------------\nThe ruthless, cutthroat business scene of Japan has turned the destruction of Yasuda into the worst economic crisis in recent memory. And as Japan falls, so do its many subsidiaries that breathed life into the Mexican Miracle and fanned it to a mighty flame. The Mexican Miracle has taken a hit, but with careful planning, we can keep it in the game."
 MEX_Kabuki_Effect_Change_event_1_tt: "Add §YThe Kabuki Effect§! which grants:\nGDP Growth: §R-2.00%§!\nCivilian Spending Factor: §R+15.00%§!\nPoverty Monthly Change: §R-0.50§!\nMonthly §KStimulation§!: §R-0.50%§!\n\n"
 MEX_Kabuki_Effect_Change_event_2_tt: "Modify §YThe Kabuki Effect§! by\nStability: §R-10.00%§!\nGDP Growth: §R-2.00%§!\nCivilian Spending Factor: §R+15.00%§!\nPoverty Monthly Change: §R-0.50§!\nMonthly §KStimulation§!: §R-0.50%§!\n\n"
 MEX_Kabuki_Effect_Change_lower_interest_rates_tt: "Modify §YThe Kabuki Effect§! by\nGDP Growth: §G+0.5%§!\nCivilian Spending Factor: §G-10.00%§!\n\n"
@@ -1195,7 +1133,7 @@ MEX_Mateos.69.tt:0 "Pushing for immediate Japanese film investment may benefit �
 MEX_Mateos.70.t:0 "Easy Money"
 MEX_Mateos.70.desc:0 "Judging by the new names appearing in Monterrey's business registry, Secretary of Industry and Commerce Raúl Salinas Lozano's initiative to support Japanese-Mexican filmmaking had been a wild success. MomoTorro Pictures, Citlaltépetl-Fuji Productions, Estudios Hokkaido, and Amorterasu had all been founded in a matter of weeks. La Bunracuna even promised "innovative family films integrating Japanese and Mexican puppetry techniques." Three further registrations in Tijuana, and ten more in the Federal District promised rapid advancements in cinematic collaboration.\n\nBut perhaps that was not the full picture.\n\nSmoke from Salinas' cigar filled his home theater, obscuring the Hirayamas' train journey from the screen. His eyes were on the financial documents spread before him anyway, looking to snip any obvious strings that would tie La Bunracuna and its ilk to their puppetmaster.\n\nHis work had been meticulous, run through his web of contacts and clients in Japan and vetted with a, carefully-compensated, producer in the Federal District. Some diligent soul might find a katakana out of place or notice some suspiciously-timed deposits into one of Salinas' many bank accounts, but why would they look?\n\nTheir eyes would be right where he wanted them: on the modest foreign reserves accruing from the venture. Another puff of the cigar and his smile deepened: or on some light entertainment."
 MEX_Mateos.70.a:0 "The silver screen is worth its weight in gold."
- 
+
 MEX_Mateos.71.t:0 "Give a Man a Fish"
 MEX_Mateos.71.desc:0 ""You want to take us back to the Porfiriato!" snarled López Mateos, "Foreign companies despoiling our resources, stealing our people's livelihoods!"\n\nSalinas didn't flinch, replying in an even tone, "The Japanese have stressed that opening up certain blocks of our fisheries to their ships is a key priority for the upcoming negotiations." Gesturing to another graph, "We will address your concerns by providing higher and more stable incomes to our Pacific regions through continued industrial development."\n\n"You try telling that to a voter in Baja California," said López Mateos, only marginally calmer. Flipping through the report to reach the Secretary's chart, he ran into the map of exactly which areas the Japanese wanted access to, and exploded again. "How close do they want to get to the US?! Ambassador Mann will accuse me of escorting every Japanese spy ship in the Pacific to OFN shores - and he'll be right!"\n\nSalinas waited a moment, then opened to a page deep in his report's appendix. "An alternative would be to establish a strict quota on Japanese fishing vessels and restrict their movement to less sensitive seas. Moving so far from their proposal won't be of much help with the Olympics unfortunately."\n\nLópez Mateos rested his throbbing head in his hands before answering -"
 MEX_Mateos.71.a:0 ""What's the tightest quota they'll accept?""
@@ -1839,6 +1777,14 @@ MEX_Mateos.225.desc:0 ""Bold. To clear out the botanical garden for our meeting,
 MEX_Mateos.225.a:0 "A handshake, to the backdrop of dahlias."
 MEX_Mateos.225.tt:0 "§VWhen one has been a Regent, there are only so many places to rise.§!\n\nOur maneuver has sidestepped Uruchurtu's opposition. The §YMetro§! will be unlocked when §VSalinas§! ascends to the Presidency."
 
+MEX_Mateos.226.t:0 "Doctors Join Striking Interns"
+MEX_Mateos.226.desc:0 "DIRECCIÓN FEDERAL DE SEGURIDAD\n\nISSUE: Mass walkouts and resignations by professional doctors; formation of unauthorized medical union, AMM.\n\nThe medical society of the General Hospital of Mexico has joined with twenty-one others in the Federal District and eleven from other states in an independent union referred to as the Mexican Medical Alliance or AMM. Composed of thousands of doctors, including former hospital directors, AMM has declared a strike in solidarity with the illegal AMMRI union of medical students and interns.\n\nAMMRI has announced it will be joining the AMM. In my evaluation, while the interns are generally eager to collaborate with the doctors, their leadership appears wary of losing autonomy. Both organizations demand the rehiring of fired doctors and interns, increased pay, and have provided a list of hospital-specific demands - see attached.\n\nDFS personnel will continue to coordinate with CNOP medical bodies to identify and publicize AMM and AMMRI members. Various CTM unions, though not medical in nature, have also offered to support the resolution of this labor dispute through public and private pressure.\n\nNevertheless, the sudden loss of AMM's experienced medical personnel has greatly exacerbated the strain caused by AMMRI's strike. Both IMSS and ISSSTE hospitals are reporting extensive waitlists for all non-urgent treatments as well as an inability to perform discrete items of urgent care. The situation is expected to deteriorate further as backlogs build in the coming days.\n\nRespectfully,\n\nCaptain Luis de la Barreda Moreno"
+MEX_Mateos.226.a:0 "Forward immediately to the President."
+
+MEX_Mateos.227.t:0 "Bernardo Olmos Hernández"
+MEX_Mateos.227.desc:0 "The signature was in blue ink. The indecipherable scrawl proclaimed that the hospital director had once been a doctor. Then, this signature had graced thousands of prescriptions and thousands of records, spreading health and knowledge throughout Durango.\n\nNow, it spread fear and hate.\n\nIt was affixed to a short note, typed in black, block letters. The AMMRI interns had compared theirs, and seen the messages were exactly the same. A boilerplate response composed in CNOP or, better yet, the Secretariat of Health and Welfare.\n\nIt told them that they had broken the law by joining an unrecognized union. That their rash action endangered public health and that their educational grant had been immediately revoked. They would receive no stipend, no bonus, and would be ineligible for employment at any ISSSTE or IMSS hospital.\n\nThat they would never become doctors."
+MEX_Mateos.227.a:0 "From director after director, thousands more signatures flowed."
+
 MEX_Mateos.228.t:0 "Talking in Circles"
 MEX_Mateos.228.desc:0 ""Good afternoon gentlemen," Ordaz said with a smile, "It's always a pleasure to speak with men of your profession. I look forward to resolving our differences."\n\nThe 15-man delegation from AMM steadied their nerves. Agreeing to this meeting was a step in the right direction, but they wouldn't allow the President to overawe them. They were here to present a petition of grievances, and they would make sure Ordaz heard every word.\n\nFor a few minutes the meeting went well. Ordaz listened attentively and even agreed with the doctors in principle. It seemed like a breakthrough might be possible.\n\n"You know," Ordaz interjected suddenly, "illegal work stoppage is a very serious offense. It can even rise to the level of social dissolution."\n\nThe delegation was stunned. "Your Excellency," said the lead negotiator, "It's not fair to characterize our movement as criminal-"\n\n"Who is calling you criminals? I am merely stating a fact."\n\nOrdaz went back to being sympathetic, only to drop the phrase "social dissolution" again a few moments later. The meeting continued in this bizarre pattern, with Ordaz alternating between acknowledging faults in the Mexican healthcare system and hinting that AMM was engaged in criminal acts.\n\nAfter two full hours the delegation had run out of patience. They finally asked the President to sign a resolution resolving their petition. Ordaz thought for a moment, then looked at the doctors and said..."
 MEX_Mateos.228.a:0 ""I cannot negotiate with an illegal union.""
@@ -1885,13 +1831,6 @@ MEX_Mateos.235.desc:0 "The lights of the café dimly lit the sidewalk as much of
 MEX_Mateos.235.a:0 ""This figure is... satisfactory. I can reallocate funds intended for our corporate arms.""
 MEX_Mateos.235.b:0 ""This figure is... a bit steep, I'm afraid. Hand me that pen and let's see what we can work out.""
 
-MEX_Mateos.226.t:0 "Doctors Join Striking Interns"
-MEX_Mateos.226.desc:0 "DIRECCIÓN FEDERAL DE SEGURIDAD\n\nISSUE: Mass walkouts and resignations by professional doctors; formation of unauthorized medical union, AMM.\n\nThe medical society of the General Hospital of Mexico has joined with twenty-one others in the Federal District and eleven from other states in an independent union referred to as the Mexican Medical Alliance or AMM. Composed of thousands of doctors, including former hospital directors, AMM has declared a strike in solidarity with the illegal AMMRI union of medical students and interns.\n\nAMMRI has announced it will be joining the AMM. In my evaluation, while the interns are generally eager to collaborate with the doctors, their leadership appears wary of losing autonomy. Both organizations demand the rehiring of fired doctors and interns, increased pay, and have provided a list of hospital-specific demands - see attached.\n\nDFS personnel will continue to coordinate with CNOP medical bodies to identify and publicize AMM and AMMRI members. Various CTM unions, though not medical in nature, have also offered to support the resolution of this labor dispute through public and private pressure.\n\nNevertheless, the sudden loss of AMM's experienced medical personnel has greatly exacerbated the strain caused by AMMRI's strike. Both IMSS and ISSSTE hospitals are reporting extensive waitlists for all non-urgent treatments as well as an inability to perform discrete items of urgent care. The situation is expected to deteriorate further as backlogs build in the coming days.\n\nRespectfully,\n\nCaptain Luis de la Barreda Moreno"
-MEX_Mateos.226.a:0 "Forward immediately to the President."
-
-MEX_Mateos.227.t:0 "Bernardo Olmos Hernández"
-MEX_Mateos.227.desc:0 "The signature was in blue ink. The indecipherable scrawl proclaimed that the hospital director had once been a doctor. Then, this signature had graced thousands of prescriptions and thousands of records, spreading health and knowledge throughout Durango.\n\nNow, it spread fear and hate.\n\nIt was affixed to a short note, typed in black, block letters. The AMMRI interns had compared theirs, and seen the messages were exactly the same. A boilerplate response composed in CNOP or, better yet, the Secretariat of Health and Welfare.\n\nIt told them that they had broken the law by joining an unrecognized union. That their rash action endangered public health and that their educational grant had been immediately revoked. They would receive no stipend, no bonus, and would be ineligible for employment at any ISSSTE or IMSS hospital.\n\nThat they would never become doctors."
-MEX_Mateos.227.a:0 "From director after director, thousands more signatures flowed."
 
 MEX_Mateos.239.t:0 "Glory's Aftershock"
 MEX_Mateos.239.desc:0 "López Mateos' lips met with the glass, indulging in the liquid fervor of victory; Mexican wine. But he was unable to swallow. Every second that stagnant puddle of wine remained in his mouth, introduced to it a rising sense of guilt. It became impossible to swallow, for López Mateos' throat had become swollen from mere thoughts.\n\nHe shook his head and slowly spit the wine out at a nearby sink. His eyes were drawn to the puddle of wine; a red splatter like blood. My presidency, López Mateos thought, was made up of massacred blood spat out. He could see their reflections in the wine - hundreds of innocents slain or wounded in the pursuit of 'peace' and 'prosperity'. He could see the vague bodies of all of the workers who had been crushed alongside the railway strikes. Another reflected faces was that of Ruben Jaramillo, a revolutionary that López Mateos sent his thugs after to execute.\n\nLópez Mateos was just like him. A revolutionary brigand, together with his late comrade Germán del Campo. The President back then, a part of the predecessor of the PRI... had sent federal agents after him and his comrade, who happened to support José Vasconcelos' candidacy. Germán was slain, just like Jaramillo, but López Mateos survived.\n\nLópez Mateos lowered himself over the sink, and prayed, in silence. I never wanted this, and neither would he have. Maybe, nobody has."
@@ -2850,11 +2789,9 @@ MEX_Nava.29.a:0 ""Sometimes you just have to play the back nine.""
  MEX_Puebla.45.desc: ""They've continually harshened their demands, Licenciado, with the meeting having failed."\n\n"Yes, I understand that clearly enough, officer. Now leave me alone—I need to figure a way forward in this mess." The door closed. Echeverría thanked his lucky stars that he had not seen the man's face as he had left. If there had been scorn, Echeverría might have started to shout; if, worse yet, there had been pity, he might have thrown something.\n\nAs well he might have. Leaning forward into the desk, Echeverría put his head in his hands. "How embarrassing this all is. Had I not gone ahead with these stupid Quixotic-disguised-as-Machiavellian plans to set off counter-protests and false-flag riots across the goddamned city, I wouldn't be sitting here with my face trying to boil itself off in embarrassment, would I now? And now the meeting is off."\n\nEcheverría felt an anger and spite that he had never felt since childhood, combined with desperation and more than a little bit of fear. His hands shaking slightly, he began to dial a telephone number.\n\n"Special Forces Command at your service, Licenciado Echeverría."\n\n"Thank you, general. I need you to send a commando of your special operations forces into the BUAP complex to release the hostages."\n\nThat would teach those subversives their place at long last."
  MEX_Puebla.45.a: "Order thrown out of whack."
 
-MEX_Puebla.46: "Sent to No Good End"
 MEX_Puebla.46.desc: "Raúl Salinas Lozano, President-elect of the United Mexican States, had to be cajoled by Echeverría and his advisors to set foot on the BUAP campus. When at last they convinced him, he went only begrudgingly. "Ach! If you say it has to be done, I'll do it, but it seems like an exercise in futility." Alas that he was right.\n\nUnlike other PRI leaders, Lozano managed to convey technocratic ideals well enough to the intellectuals that comprised the core of the protest movement. People seemed to like him, though it wasn't yet enough to solve the problem. But just a bit more effort—\n\n"Sir! The counter-protestors, these Tecos and national Catholics, they've started riots! We need to get out of here!"\n\nHis head throbbing in an imitation of his predecessor, Salinas Lozano heeded the plea implicit in the message and ran for it.\n\n"How bitter it all is," the President-elect murmured grimly as he observed the chaos from a safe distance. "These lower-class yokels couldn't behave befittingly, couldn't stay civilized with their upjumped little protest. Good grief, what a nuisance."\n\nA crackdown would be useless, Salinas Lozano knew. "No, I will not authorize it, Under-Secretary. I have already been given enough grounds for disappointment with your leadership of this situation.""
 MEX_Puebla.46.a: "Order thrown out of whack."
 
-MEX_Puebla.47: "Sent to No Good End"
 MEX_Puebla.47.desc: "Carlos Alberto Madrazo Becerra, President-elect of the United Mexican States, did not take much convincing by Echeverría and his advisors to set foot on the BUAP campus. In fact he questioned why they hadn't suggested it to him sooner. "Well, then, let's get on with it, why don't we? Those students are acting up because they don't have someone to listen to them, and you know full well how skilled I am at that. Let's go!"\n\nHe would have been right, too, had things not gone wrong right before he was about to make an explosive speech that would've distracted the students from their current struggle no problem. Instead the auditorium was breached by the counter-protestors, who immediately started a riot and incited chaos.\n\n"God fucking damn it! What is this nonsense, Echeverría? What bullshit have you set off?" Echeverría had, in a display of uncharacteristic displeasure, put his face in one of his palms. "You may well hang your head, under-secretary, but now go exterminate these goddamn Nazi-fascists. Those scum need to pay more than anything right now!"\n\nEcheverría shook his head violently and set about doing that, while Madrazo grabbed hold of every policeman he could find and sent them to the riots. Then after all the police were deployed he had Echeverría send in the DFS and the ground forces to deal with the counter-protestors too.\n\nA student watched the mess from another angle, looking on with a mix of disgust, concern, and Schadenfreude. "Our moron president-elect fucked things up, but at least he went after the Tecos. There's that at least."\n\nHe then had to dodge a stray brickbat, forcing him to reconsider his opinion."
 MEX_Puebla.47.a: "Order thrown out of whack."
 
@@ -3240,7 +3177,6 @@ MEX_SB_low_increase_unity_tt:0 "£GFX_MEX_PRI_crisis_pact_strength §QPact§!-§
 MEX_SB_high_decrease_unity_tt:0 "£GFX_MEX_PRI_crisis_pact_strength §QPact§!-§KStrength§! will §Rdecrease§! by §Y15§!."
 MEX_SB_med_decrease_unity_tt:0 "£GFX_MEX_PRI_crisis_pact_strength §QPact§!-§KStrength§! will §Rdecrease§! by §Y10§!."
 MEX_SB_low_decrease_unity_tt:0 "£GFX_MEX_PRI_crisis_pact_strength §QPact§!-§KStrength§! will §Rdecrease§! by §Y5§!."
-MEX_kabuki_industralist_faction_locks_tt:0 "£mex_industrialists_texticon §wThe Industrialists§! decide where to place their §Ysupport§!, currently they support [ROOT.businessmen_preferred_president]\n\nFailing to sway £mex_industrialists_texticon §wThe Industrialists§! will §Rpenalise§! other §Yfaction's loyalty§!."
 MEX_kabuki_bureaucracy_faction_locks_tt:0 "£mex_party_officials_texticon §QThe Party Bureaucracy§! decide where to place their §Ysupport§!, currently they support [ROOT.officials_preferred_president]\n\nFailing to sway £mex_party_officials_texticon §QThe Party Bureaucracy§! will §Rpenalise§! other §Yfaction's loyalty§!."
 MEX_kabuki_workers_faction_locks_tt:0 "£mex_workers_texticon §xThe Workers§! decide where to place their §Ysupport§!, currently they support [ROOT.workers_preferred_president]\n\nWe §Rcannot§! fail to sway £mex_workers_texticon §xThe Workers§!..."
 MEX_kabuki_dfs_faction_locks_tt:0 "£mex_dfs_texticon §KThe DFS§! decide where to place their §Ysupport§!, currently they support [ROOT.dfs_preferred_president]\n\nWe §Rcannot§! fail to sway £mex_dfs_texticon §KThe DFS§!..."
@@ -3251,7 +3187,6 @@ preferred_no_one:0 "no one"
 MEX_Kabuki_Crisis_category:0 "§QThe§! §VKabuki§! §KCrisis§!"
 MEX_Kabuki_Crisis_category_desc:0 "§QThe§! §VKabuki§! §KCrisis§!, once a simple economic crisis, now has a §Epolitical§! price to pay too. To deal with it, we must sway the various §Yinterest groups§! to our side. Selecting a faction in will toggle decisions for factions relevant to the current state of §QThe§! §VKabuki§! §KCrisis§!."
 MEX_kabuki_crisis_continues:0 "§RTHE CRISIS CONTINUES§!"
-MEX_kabuki_industralists_pick_sides:0 "£mex_industrialists_texticon §wThe Industrialists§! Choose Their Side"
 MEX_kabuki_bureaucracy_pick_sides:0 "£mex_party_officials_texticon §QThe Party Bureaucracy§! Choose Their Side"
 MEX_kabuki_dfs_pick_sides:0 "£mex_dfs_texticon §KThe DFS§! Choose Their Side"
 MEX_bureaucracy_have_chosen:0 "£mex_party_officials_texticon §QThe Party Bureaucracy§! have chosen where their support shall go"
@@ -3840,7 +3775,7 @@ MEX_the_olympic_dream_tt:0 "§YWe'll need to make a decision.§!"
  ###################################
 
  MEX_Succession_category_2:0 "The Battle for Succession"
- 
+
  MEX_Succession_el_topado_notepad_button_TT:0 "Click to open notepad"
  MEX_Succession_El_Tapado_lead:0 "El Tapado [MEX_Succesion_et_lead_hint]"
  MEX_Succesion_et_none:0 "desires a shake up"
@@ -4182,7 +4117,7 @@ el_tapado_lan_summary_opinion:0 "[ROOT.summary_lan_gbp]"
  MEX_PRI_tt:0 "The Leviathan"
  MEX_PRI_bottom_gui_tt:0 "Open The Leviathan GUI"
  MEX_PRI_info_tt:0 "The heaving tentacles of the £GFX_mex_pri_texticon §nP§!§WR§!§xI§! Leviathan must clasp a vast and diverse nation. Its corporatist framework encompasses £mex_workers_texticon §xWorkers§!, through the CTM, and £mex_peasantry_texticon §rPeasants§!, through the CNC, while the CNOP, a hodgepodge of middle class and elite groups, includes the economically-vital  £mex_industrialists_texticon §wIndustrialists§!. £mex_intelligentsia_texticon §PIntellectuals§!, whether world-famous authors or humble students, are governed by a different type of Licenciado, the omnipresent £mex_party_officials_texticon §QParty Bureaucrats§!. And lurking behind all of their shadows - the secretive and brutal £mex_dfs_texticon §KDFS§!.\n\nThe more §YPower§! these groups have, the more they can propel Mexico forward. But if that §YPower§! exceeds their §GLoyalty§! to the £GFX_mex_pri_texticon §nP§!§WR§!§xI§!... they will become unmanageable and cease to provide benefits. Yet there is an alternative to §GLoyalty§! - §RCorruption§!. Groups can be subverted with bribes and blackmail, offering a form of control, if one that scales down the benefits of their §YPower§!. §RCorruption§! benefits, unlike §YPower§!, will not be deactivated if it is above §GLoyalty§!. §RCorruption§!, though, has its costs, such as increasing the price of Projects.\n\nIf the past is any indication, the £GFX_mex_pri_texticon §nP§!§WR§!§xI§!'s grip on these critical constituencies will be tested by a series of Crises. The Leviathan, with its great mass and infinite instruments, must maintain its firm hold. Or who knows what will become of Mexico?"
- 
+
  MEX_PRI_crisis_bar_1:0 "§RBAR\nONE DESC§!"
  MEX_PRI_crisis_bar_2:0 "§RBAR\nTWO DESC§!"
  MEX_PRI_action_example:0 "§GMEET\nUNION\nLEADERS§!"
@@ -4365,9 +4300,9 @@ MEX_PRI_kabuki_ahead_Madrazo:0 "§KMadrazo§! §Yhas the upper hand.§!"
  MEX_PRI_group_power_num:0 "§Y[?MEX_PRI_group_power^MEX_PRI_selected_group|0]§!"
  MEX_PRI_group_loyalty_num:0 "§G[?MEX_PRI_group_loyalty^MEX_PRI_selected_group|0]§!"
  MEX_PRI_group_corruption_num:0 "§R[?MEX_PRI_group_corruption^MEX_PRI_selected_group|0]§!"
- 
- #Doctors Strike - PRI GUI
- 
+
+ #Doctors' Strike - PRI GUI
+
  MEX_PRI_doctor_intern_union_title:0 "AMMRI, Interns" 
  MEX_ds_amm_not_formed:0 "DISORGANIZED"
  MEX_ds_amm_formed:0 "AMM, Doctors"
@@ -4384,7 +4319,7 @@ MEX_PRI_kabuki_ahead_Madrazo:0 "§KMadrazo§! §Yhas the upper hand.§!"
  doctor_current_approach:0 "Approach:\n[ROOT.doctor_approach]"
  approach_not_necessary:0 "Not Necessary"
  approach_amm_formed:0 "Make No Promises"
- MEX_ds_intern_determined:0 "[?intern_target_radicalism]
+ MEX_ds_intern_determined:0 "[?intern_target_radicalism]"
  approach_not_determined:0 "Let Them Wither"
  harsh_action_approach:0 "Crack Down"
  push_into_irrelevance_approach:0 "Starve Out"
@@ -4408,9 +4343,9 @@ MEX_PRI_kabuki_ahead_Madrazo:0 "§KMadrazo§! §Yhas the upper hand.§!"
  doctor_double_standard_description:0 "The AMM represents a large portion of our middle class, the support base of our President. We will ensure they are kept happy while we isolate them from the AMMRI."
  doctor_absorb_the_unions_description:0 "The AMM are made of highly educated, highly paid professionals. They are reasonable. We will seek out negotiations to ensure they are absorbed into the state unions."
  doctor_annex_the_unions_description:0 "The AMM are made of highly educated, highly paid professionals, but they have proven themselves unreasonable. They must be forced into the state unions."
- 
- #Doctors Strike - Decisions GUI
- 
+
+ #Doctors' Strike - Decisions GUI
+
  MEX_PRI_doctors_strike:0 "Doctor Strike"
  MEX_PRI_doctors_strike_tt:0 "§YDoctor Strike§!\n§g--------------§!\n§gWhat began as a single, confined §Wprotest§! over missing bonuses has now ballooned into a §Rcrisis§! that is threatening to grind §KMexico§!'s already strained §Ghealthcare infrastructure§! to a halt. The £GFX_DoctorsStrike_interns §WAsociación Mexicana de Médicos Residentes e Internos§!, a §Wcoalition§! of displeased medical workers spanning interns, doctors, and hospital staff, have coalesced to air their concerns over lack of §Gincreased§! pay and workplace conditions, with the scope of the demands §Gincreasing§! to include broad social justice reforms and addressing general §Geconomic§! inequality.\n\nThe path to a §Gpeaceful§! resolution must be carefully tread - one §Rwrong§! move, and the §Wstrike§! could slip out of control. Caving into demands might spark workers in other sectors to do the same, while ignoring and suppressing the §Wstrike§! could further §Rradicalize§! the £GFX_DoctorsStrike_interns §Wmovement§!. A §Gcompromise§!, however, carries the risk of pleasing no one. Regardless of the path taken, action must be taken swiftly, for every day §Rwithout§! functioning §Whospitals§! means more §KMexican§! lives §Rlost§!."
 
@@ -4419,9 +4354,9 @@ MEX_PRI_kabuki_ahead_Madrazo:0 "§KMadrazo§! §Yhas the upper hand.§!"
 
  intern_radicalism:0 "Intern Radicalism: [?intern_radicalism]"
  doctor_radicalism:0 "Doctor Radicalism: [?doctor_radicalism]"
- 
+
  # El Tapado 2
- 
+
  MEX_el_tapado_2:0 "The Battle for the Nation"
  MEX_el_tapado_2_button_tt:0 "Click to open the project"
  MEX_tap2_legacy_weakest:0 "El Tapado reminisces on the past"
@@ -4446,7 +4381,7 @@ MEX_PRI_kabuki_ahead_Madrazo:0 "§KMadrazo§! §Yhas the upper hand.§!"
  el_tapado_2_display_factions_tt:0 "Select to toggle display view."
  el_tapado_2_puebla_increase:0 "§Y2§!"
  el_tapado_2_puebla_normal:0 "§Y1§!"
- 
+
  el_tapado_2_button1_tt:0 "[ROOT.el_tapado_2_button1_tooltip]"
  el_tapado_2_button1_tooltip1:0 "§YOrganize a Rally§!\n\n§YEffects when selected:§!\n£GFX_MEX_legacy_texticon §ELegacy§! preparation will §Gincrease§! by §Y1§!.\n\nCost: £political_power_texticon §Y10§!\nActive for §Y35§! days."
  el_tapado_2_button1_tooltip2:0 "§YHelp Influential PRI Members Adjust to El Tapado§!\n\n§YEffects when selected:§!\n£GFX_MEX_construction_texticon §BConstruction§! preparation will §Gincrease§! by [ROOT.el_tapado_2_construction_puebla].\n\nCost: £political_power_texticon §Y10§!\nActive for §Y35§! days."
@@ -4459,7 +4394,7 @@ MEX_PRI_kabuki_ahead_Madrazo:0 "§KMadrazo§! §Yhas the upper hand.§!"
  el_tapado_2_button3_tooltip1:0 "§YFree Non-Threatening Political Prisoners§!\n\n§YEffects when selected:§!\n§GIncreases§! £GFX_MEX_legacy_texticon §ELegacy§! preparation by §Y2§!, §Rdecreases§! £GFX_MEX_construction_texticon §BConstruction§! and £GFX_MEX_perception_texticon §dPerception§! preparation by §Y1§!.\n\nCost: £political_power_texticon §Y10§!\nActive for §Y7§! days."
  el_tapado_2_button3_tooltip2:0 "§YFamiliarize El Tapado to the Affairs of State§!\n\n§YEffects when selected:§!\n§GIncreases§! £GFX_MEX_construction_texticon §BConstruction§! preparation by §Y2§!, §Rdecreases§! £GFX_MEX_legacy_texticon §ELegacy§! and £GFX_MEX_perception_texticon §dPerception§! preparation by §Y1§!.\n\nCost: £political_power_texticon §Y10§!\nActive for §Y7§! days."
  el_tapado_2_button3_tooltip3:0 "§YTelevise the Process§!\n\n§YEffects when selected:§!\n§GIncreases§! £GFX_MEX_perception_texticon §dPerception§! preparation by §Y2§!, §Rdecreases§! £GFX_MEX_legacy_texticon §ELegacy§! and £GFX_MEX_construction_texticon §BConstruction§! preparation by §Y1§!.\n\nCost: £political_power_texticon §Y10§!\nActive for §Y7§! days."
- 
+
  el_tapado_2_button1_lock:0 "[ROOT.el_tapado_2_button1_lock_tooltip]"
  el_tapado_2_button1_lock_tooltip1:0 "§YOrganize a Rally§!\n\n§YEffects when selected:§!\n£GFX_MEX_legacy_texticon §ELegacy§! preparation will §Gincrease§! by §Y1§!.\n\nCost: £political_power_texticon §Y10§!\nAvailable for reselection in §Y[?MEX_tap2_legacy_button1_variable]§! days."
  el_tapado_2_button1_lock_tooltip2:0 "§YHelp Influential PRI Members Adjust to El Tapado§!\n\n§YEffects when selected:§!\n£GFX_MEX_construction_texticon §BConstruction§! preparation will §Gincrease§! by [ROOT.el_tapado_2_construction_puebla].\n\nCost: £political_power_texticon §Y10§!\nAvailable for reselection in §Y[?MEX_tap2_construction_button1_variable]§! days."
@@ -4472,7 +4407,7 @@ MEX_PRI_kabuki_ahead_Madrazo:0 "§KMadrazo§! §Yhas the upper hand.§!"
  el_tapado_2_button3_lock_tooltip1:0 "§YFree Non-Threatening Political Prisoners§!\n\n§YEffects when selected:§!\n§GIncreases§! £GFX_MEX_legacy_texticon §ELegacy§! preparation by §Y2§!, §Rdecreases§! £GFX_MEX_construction_texticon §BConstruction§! and £GFX_MEX_perception_texticon §dPerception§! preparation by §Y1§!.\n\nCost: £political_power_texticon §Y10§!\nAvailable for reselection in §Y[?MEX_tap2_legacy_button3_variable]§! days."
  el_tapado_2_button3_lock_tooltip2:0 "§YFamiliarize El Tapado to the Affairs of State§!\n\n§YEffects when selected:§!\n§GIncreases§! £GFX_MEX_construction_texticon §BConstruction§! preparation by §Y2§!, §Rdecreases§! £GFX_MEX_legacy_texticon §ELegacy§! and £GFX_MEX_perception_texticon §dPerception§! preparation by §Y1§!.\n\nCost: £political_power_texticon §Y10§!\nAvailable for reselection in §Y[?MEX_tap2_construction_button3_variable]§! days."
  el_tapado_2_button3_lock_tooltip3:0 "§YTelevise the Process§!\n\n§YEffects when selected:§!\n§GIncreases§! £GFX_MEX_perception_texticon §dPerception§! preparation by §Y2§!, §Rdecreases§! £GFX_MEX_legacy_texticon §ELegacy§! and £GFX_MEX_construction_texticon §BConstruction§! preparation by §Y1§!.\n\nCost: £political_power_texticon §Y10§!\nAvailable for reselection in §Y[?MEX_tap2_perception_button3_variable]§! days."
- 
+
  el_tapado_left_furnace_switch:0 "§Y5§! £GFX_MEX_legacy_texticon §ELegacy§! preparation, £political_power_texticon §Y5§! and §Y$25M§! is needed to start a campaign."
  el_tapado_furnace_switch2:0 "This campaign is §Gactive."
  el_tapado_middle_furnace_switch:0 "§Y5§! £GFX_MEX_construction_texticon §BConstruction§! preparation, £political_power_texticon §Y5§! and §Y$25M§! is needed to start a campaign."
@@ -4480,7 +4415,7 @@ MEX_PRI_kabuki_ahead_Madrazo:0 "§KMadrazo§! §Yhas the upper hand.§!"
  el_tapado_left_furnace_switch_inactive:0 "[ROOT.el_tapado_left_furnace_switch_inactive_tt]"
  el_tapado_middle_furnace_switch_inactive:0 "[ROOT.el_tapado_middle_furnace_switch_inactive_tt]"
  el_tapado_right_furnace_switch_inactive:0 "[ROOT.el_tapado_right_furnace_switch_inactive_tt]"
- 
+
  el_tapado_2_left_loyalty:0 "[ROOT.el_tapado_2_left_loyalty]"
  el_tapado_2_left_loyalty_peasants:0 "§GLoyalty§!: [?MEX_PRI_group_loyalty^1|0]"
  el_tapado_2_left_loyalty_dfs:0 "§GLoyalty§!: [?MEX_PRI_group_loyalty^2|0]"
@@ -4493,7 +4428,7 @@ MEX_PRI_kabuki_ahead_Madrazo:0 "§KMadrazo§! §Yhas the upper hand.§!"
  el_tapado_2_left_corruption_peasants:0 "§RCaciquism§!: [?MEX_PRI_group_corruption^1|0]"
  el_tapado_2_left_corruption_dfs:0 "§RCriminality§!: [?MEX_PRI_group_corruption^2|0]"
  el_tapado_2_left_corruption_workers:0 "§RCronyism§!: [?MEX_PRI_group_corruption^0|0]"
- 
+
  el_tapado_2_right_loyalty:0 "[ROOT.el_tapado_2_right_loyalty]"
  el_tapado_2_right_loyalty_intelletucals:0 "§GLoyalty§!: [?MEX_PRI_group_loyalty^3|0]"
  el_tapado_2_right_loyalty_officials:0 "§GLoyalty§!: [?MEX_PRI_group_loyalty^5|0]"
@@ -4506,14 +4441,14 @@ MEX_PRI_kabuki_ahead_Madrazo:0 "§KMadrazo§! §Yhas the upper hand.§!"
  el_tapado_2_right_corruption_intelletucals:0 "§RCynicism§!: [?MEX_PRI_group_corruption^3|0]"
  el_tapado_2_right_corruption_officials:0 "§RCorrosion§!: [?MEX_PRI_group_corruption^5|0]"
  el_tapado_2_right_corruption_businessmen:0 "§RCorruption§!: [?MEX_PRI_group_corruption^4|0]" 
- 
+
  el_tapado_2_workers_tt:0 "£mex_workers_texticon §xThe Workers§!\n-------------------\n§YPower§! Benefit - Urban Quality Of Life: [?MEX_the_leviathan_effects_array^0|+=2%]\n§YPower§! Benefit - Construction Speed: [?MEX_the_leviathan_effects_array^1|+=2%]\n§RCronyism§! Benefit - Inflation Rate Modifier: [?MEX_the_leviathan_effects_array^2|-=2%%]"
  el_tapado_2_peasants_tt:0 "£mex_peasantry_texticon §rThe Peasantry§!\n-------------------\n§YPower§! Benefit - Rural Quality Of Life: [?MEX_the_leviathan_effects_array^3|+=2%]\n§YPower§! Benefit - Agrarian Productivity: [?MEX_the_leviathan_effects_array^4|+=2%]\n§RCaciquism§! Benefit - Resource Gain Efficiency: [?MEX_the_leviathan_effects_array^5|+2%]"
  el_tapado_2_dfs_tt:0 "£mex_dfs_texticon §KThe DFS§!\n-------------------\n§YPower§! Benefit - Daily Command Power Gain: [?MEX_the_leviathan_effects_array^6|=+]\n§YPower§! Benefit - Stability: [?MEX_the_leviathan_effects_array^7|+=2%]\n§RCriminality§! Benefit - Miscellaneous Income: §Y[?MEX_the_leviathan_effects_array^8|2]B USD§!"
  el_tapado_2_intellectuals_tt:0 "£mex_intelligentsia_texticon §PThe Intelligentsia§!\n-------------------\n§YPower§! Benefit - Research Speed: [?MEX_the_leviathan_effects_array^9|+=2%]\n§YPower§! Benefit - Base War Support: [?MEX_the_leviathan_effects_array^10|+=2%]\n§RCynicism§! Benefit - Political Power Gain: [?MEX_the_leviathan_effects_array^11|=+]"
  el_tapado_2_businessmen_tt:0 "£mex_industrialists_texticon §wThe Industrialists§!\n-------------------\n§YPower§! Benefit - Base Stimulation: [?MEX_the_leviathan_effects_array^12|+=2%]\n§YPower§! Benefit - Stimulation Decay: [?MEX_the_leviathan_effects_array^13|-=2%]\n§RCorruption§! Benefit - Mexican Business Influence: [?MEX_the_leviathan_effects_array^14|+=2%%]"
  el_tapado_2_officials_tt:0 "£mex_party_officials_texticon §QThe Party Bureaucracy§!\n-------------------\n§YPower§! Benefit - Political Power Gain: [?MEX_the_leviathan_effects_array^15|+=2%]\n§YPower§! Benefit - Civilian Spending: [?MEX_the_leviathan_effects_array^16|-=2%]\n§RCorrosion§! Benefit - Taxable Population: [?MEX_the_leviathan_effects_array^17|+=2%]"
- 
+
  el_tapado_left_faction_loyalty_tt:0 "[ROOT.left_faction_loyalty_effect_selector]"
  el_tapado_2_peasantry_loyalty_effect:0 "§YTarget Faction Loyalty\n\nEffects when selected:§!\n£mex_peasantry_texticon §rPeasant§! §GLoyalty§! will §Gincrease§!.\n\nCost: £political_power_texticon §Y5§!, §Y5§!£GFX_MEX_legacy_texticon §ELegacy§!\n---------------------\nOut of §GLoyalty§!, §YPower§! and §RCorruption§!, only one may be targeted §Yper focus§! for this faction. £GFX_MEX_legacy_texticon §ELegacy§! campaign must be activated for this effect."
  el_tapado_2_dfs_loyalty_effect:0 "§YTarget Faction Loyalty\n\nEffects when selected:§!\n£mex_dfs_texticon §KDFS§! §GLoyalty§! will §Gincrease§!.\n\nCost: £political_power_texticon §Y5§!, §Y5§!£GFX_MEX_construction_texticon §BConstruction§!\n---------------------\nOut of §GLoyalty§!, §YPower§! and §RCorruption§!, only one may be targeted §Yper focus§! for this faction. £GFX_MEX_construction_texticon §BConstruction§! campaign must be activated for this effect."
@@ -4526,7 +4461,7 @@ MEX_PRI_kabuki_ahead_Madrazo:0 "§KMadrazo§! §Yhas the upper hand.§!"
  el_tapado_2_peasantry_corruption_effect:0 "§YTarget Faction Caciquism\n\nEffects when selected:§!\n£mex_peasantry_texticon §rPeasant§! §RCaciquism§! will §Gdecrease§!.\n\nCost: £political_power_texticon §Y5§!, §Y5§!£GFX_MEX_legacy_texticon §ELegacy§!\n---------------------\nOut of §GLoyalty§!, §YPower§! and §RCorruption§!, only one may be targeted §Yper focus§! for this faction. £GFX_MEX_legacy_texticon §ELegacy§! campaign must be activated for this effect."
  el_tapado_2_dfs_corruption_effect:0 "§YTarget Faction Criminality\n\nEffects when selected:§!\n£mex_dfs_texticon §KDFS§! §RCriminality§! will §Gdecrease§!.\n\nCost: £political_power_texticon §Y5§!, §Y5§!£GFX_MEX_construction_texticon §BConstruction§!\n---------------------\nOut of §GLoyalty§!, §YPower§! and §RCorruption§!, only one may be targeted §Yper focus§! for this faction. £GFX_MEX_construction_texticon §BConstruction§! campaign must be activated for this effect."
  el_tapado_2_workers_corruption_effect:0 "§YTarget Faction Cronyism\n\nEffects when selected:§!\n£mex_workers_texticon §xWorkers§! §RCronyism§! will §Gdecrease§!.\n\nCost: £political_power_texticon §Y5§!, §Y5§!£GFX_MEX_perception_texticon §dPerception§!\n---------------------\nOut of §GLoyalty§!, §YPower§! and §RCorruption§!, only one may be targeted §Yper focus§! for this faction. £GFX_MEX_perception_texticon §dPerception§! campaign must be activated for this effect."
- 
+
  el_tapado_right_faction_loyalty_tt:0 "[ROOT.right_faction_loyalty_effect_selector]"
  el_tapado_2_intelletucals_loyalty_effect:0 "§YTarget Faction Loyalty\n\nEffects when selected:§!\n£mex_intelligentsia_texticon §PIntellectual§! §GLoyalty§! will §Gincrease§!.\n\nCost: £political_power_texticon §Y5§!, §Y5§!£GFX_MEX_legacy_texticon §ELegacy§!\n---------------------\nOut of §GLoyalty§!, §YPower§! and §RCorruption§!, only one may be targeted §Yper focus§! for this faction. £GFX_MEX_legacy_texticon §ELegacy§! campaign must be activated for this effect."
  el_tapado_2_businessmen_loyalty_effect:0 "§YTarget Faction Loyalty\n\nEffects when selected:§!\n£mex_industrialists_texticon §wIndustrialists§! §GLoyalty§! will §Gincrease§!.\n\nCost: £political_power_texticon §Y5§!, §Y5§!£GFX_MEX_perception_texticon §dPerception§!\n---------------------\nOut of §GLoyalty§!, §YPower§! and §RCorruption§!, only one may be targeted §Yper focus§! for this faction. £GFX_MEX_perception_texticon §dPerception§! campaign must be activated for this effect."
@@ -4539,7 +4474,7 @@ MEX_PRI_kabuki_ahead_Madrazo:0 "§KMadrazo§! §Yhas the upper hand.§!"
  el_tapado_2_intelletucals_corruption_effect:0 "§YTarget Faction Cynicism\n\nEffects when selected:§!\n£mex_intelligentsia_texticon §PIntellectual§! §RCynicism§! will §Gdecrease§!.\n\nCost: £political_power_texticon §Y5§!, §Y5§!£GFX_MEX_legacy_texticon §ELegacy§!\n---------------------\nOut of §GLoyalty§!, §YPower§! and §RCorruption§!, only one may be targeted §Yper focus§! for this faction. £GFX_MEX_legacy_texticon §ELegacy§! campaign must be activated for this effect."
  el_tapado_2_businessmen_corruption_effect:0 "§YTarget Faction Corruption\n\nEffects when selected:§!\n£mex_industrialists_texticon §wIndustrialists§! §RCorruption§! will §Gdecrease§!.\n\nCost: £political_power_texticon §Y5§!, §Y5§!£GFX_MEX_perception_texticon §dPerception§!\n---------------------\nOut of §GLoyalty§!, §YPower§! and §RCorruption§!, only one may be targeted §Yper focus§! for this faction. £GFX_MEX_perception_texticon §dPerception§! campaign must be activated for this effect."
  el_tapado_2_officials_corruption_effect:0 "§YTarget Faction Corrosion\n\nEffects when selected:§!\n£mex_party_officials_texticon §QParty Bureaucracy§! §RCorrosion§! will §Gdecrease§!.\n\nCost: £political_power_texticon §Y5§!, §Y5§!£GFX_MEX_construction_texticon §BConstruction§!\n---------------------\nOut of §GLoyalty§!, §YPower§! and §RCorruption§!, only one may be targeted §Yper focus§! for this faction. £GFX_MEX_construction_texticon §BConstruction§! campaign must be activated for this effect."
- 
+
 # party popularity increase/decrease
  MEX_increase_orthodox_low_tt: "Change £GFX_mex_pri_texticon §nP§!§WR§!§xI§! popularity: §G+1.00%§!"
  MEX_increase_orthodox_med_tt: "Change £GFX_mex_pri_texticon §nP§!§WR§!§xI§! popularity: §G+2.50%§!"
@@ -4950,28 +4885,103 @@ MEX_PRI_kabuki_ahead_Madrazo:0 "§KMadrazo§! §Yhas the upper hand.§!"
  MEX_PRI_decrease_ordaz_pop_all_factions_med_tt:0 "§YAll factions'§! support for §QOrdaz§! will §Rdecrease§!."
  MEX_PRI_decrease_ordaz_pop_all_factions_high_tt:0 "§YAll factions'§! support for §QOrdaz§! will significantly §Rdecrease§!."
  ## ASSORTED LAWS ##
- MEX_get_law_tooltip: "[GetAssortedLawsDescMEX]"
 
+# ===== Рядки з UA, яких немає в EN (перенесено в кінець) =====
+# Infantry anti tank #
+# Infantry anti air #
+# Anti air #
+###### PARTIES / COUNTRY NAMES
+ #Doctors Strike - PRI GUI
+ #Doctors Strike - Decisions GUI
+MEX_motorized_equipment_1_desc:0 "Custom military variants of civilian trucks with military-only improvements, such as upgraded engines and hardened components tailored to survive the harsh conditions and demands of military operations."
+MEX_motorized_equipment_2_desc:0 "Specially designed vehicles, geared specifically for military usage, these vehicles feature a host of design choices based on lessons learned from recent wars, along with compatibility tweaks for use with other military equipment."
+MEX_motorized_equipment_3_desc:0 "These trucks were put through rigorous testing in order to maximize the endurance and lifespan of the vehicles, ensuring that they will not break down in the field even when pushed to the absolute limit."
+MEX_motorized_equipment_4_desc:0 "Motorized equipment with fairly significant armor and anti-landmine plating on the underside of the vehicle. Tried and tested to be able to tackle almost any terrain on the globe."
+MEX_artillery_equipment_2_desc:0 "Light-weight artillery capable of being broken down for transport, making it possible to bring artillery support to areas previously difficult to reach."
+MEX_artillery_equipment_3_desc:0 "Light-weight artillery capable of being broken down for transport, making it possible to bring artillery support to areas previously difficult to reach."
+MEX_artillery_equipment_4_desc:0 "Light-weight artillery capable of being broken down for transport, making it possible to bring artillery support to areas previously difficult to reach."
+MEX_artillery_equipment_5_desc:0 "Light-weight artillery capable of being broken down for transport, making it possible to bring artillery support to areas previously difficult to reach."
+MEX_IFV_artillery_equipment_1_desc:0 "Larger caliber rounds and better propellants are today's order in the post-war decade, even for self-propelled artillery chassis."
+MEX_IFV_artillery_equipment_2_desc:0 "Larger caliber rounds and better propellants are today's order in the post-war decade, even for self-propelled artillery chassis"
+MEX_IFV_artillery_equipment_3_desc:0 "Larger caliber rounds and better propellants are today's order in the post-war decade, even for self-propelled artillery chassis"
+MEX_IFV_artillery_equipment_4_desc:0 "Larger caliber rounds and better propellants are today's order in the post-war decade, even for self-propelled artillery chassis"
+MEX_IFV_artillery_equipment_5_desc:0 "Larger caliber rounds and better propellants are today's order in the post-war decade, even for self-propelled artillery chassis"
+MEX_MBT_artillery_equipment_1_desc:0 "A large artillery piece mounted on a heavy chassis, these self-propelled guns carry a lot of firepower."
+MEX_MBT_artillery_equipment_2_desc:0 "A large artillery piece mounted on a heavy chassis, these self-propelled guns carry a lot of firepower."
+MEX_MBT_artillery_equipment_3_desc:0 "A large artillery piece mounted on a heavy chassis, these self-propelled guns carry a lot of firepower."
+MEX_MBT_artillery_equipment_4_desc:0 "A large artillery piece mounted on a heavy chassis, these self-propelled guns carry a lot of firepower."
+MEX_MBT_artillery_equipment_5_desc:0 "A large artillery piece mounted on a heavy chassis, these self-propelled guns carry a lot of firepower."
+MEX_anti_air_equipment_1_desc:0 "The rapidly changing situation above the ground meant that anti-air guns needed to be able to move quickly from one place to another. Towed anti air made this possible."
+MEX_anti_air_equipment_2_desc:0 "The rapidly changing situation above the ground meant that anti-air guns needed to be able to move quickly from one place to another. Towed anti air made this possible."
+MEX_anti_air_equipment_3_desc:0 "The rapidly changing situation above the ground meant that anti-air guns needed to be able to move quickly from one place to another. Towed anti air made this possible."
+MEX_anti_air_equipment_4_desc:1 "The rapidly changing situation above the ground meant that anti-air guns needed to be able to move quickly from one place to another. Towed anti air made this possible."
+MEX_IFV_aa_equipment_1_desc:0 "With the mobile warfare doctrine fully adopted by most nations worldwide, it's only natural that artillery and support pieces have been adapted. Light and powerful, self-propelled anti-air batteries can protect the army from any airborne peril as it advances or retreats."
+MEX_IFV_aa_equipment_2_desc:0 "With the mobile warfare doctrine fully adopted by most nations worldwide, it's only natural that artillery and support pieces have been adapted. Light and powerful, self-propelled anti-air batteries can protect the army from any airborne peril as it advances or retreats."
+MEX_IFV_aa_equipment_3_desc:0 "With the mobile warfare doctrine fully adopted by most nations worldwide, it's only natural that artillery and support pieces have been adapted. Light and powerful, self-propelled anti-air batteries can protect the army from any airborne peril as it advances or retreats."
+MEX_IFV_aa_equipment_4_desc:0 "With the mobile warfare doctrine fully adopted by most nations worldwide, it's only natural that artillery and support pieces have been adapted. Light and powerful, self-propelled anti-air batteries can protect the army from any airborne peril as it advances or retreats."
+MEX_IFV_aa_equipment_5_desc:0 "With the mobile warfare doctrine fully adopted by most nations worldwide, it's only natural that artillery and support pieces have been adapted. Light and powerful, self-propelled anti-air batteries can protect the army from any airborne peril as it advances or retreats."
+MEX_MBT_aa_equipment_1_desc:0 "Heavy anti-air batteries are perfect to protect the army from enemy bombers or other heavy aircraft with their powerful payload. No longer towed or fixed into place, they are now self propelled for higher autonomy and mobility."
+MEX_MBT_aa_equipment_2_desc:0 "Heavy anti-air batteries are perfect to protect the army from enemy bombers or other heavy aircraft with their powerful payload. No longer towed or fixed into place, they are now self propelled for higher autonomy and mobility."
+MEX_MBT_aa_equipment_3_desc:0 "Heavy anti-air batteries are perfect to protect the army from enemy bombers or other heavy aircraft with their powerful payload. No longer towed or fixed into place, they are now self propelled for higher autonomy and mobility."
+MEX_MBT_aa_equipment_4_desc:0 "Heavy anti-air batteries are perfect to protect the army from enemy bombers or other heavy aircraft with their powerful payload. No longer towed or fixed into place, they are now self propelled for higher autonomy and mobility."
+MEX_MBT_aa_equipment_5_desc:0 "Heavy anti-air batteries are perfect to protect the army from enemy bombers or other heavy aircraft with their powerful payload. No longer towed or fixed into place, they are now self propelled for higher autonomy and mobility."
+MEX_light_stealth_equipment_1:0 "F-19 Spider"
+MEX_light_stealth_equipment_1_short:0 "F-19 Spider"
+MEX_light_stealth_equipment_2:0 "F-22A Raptor"
+MEX_light_stealth_equipment_2_short:0 "F-22A Raptor"
+MEX_jet_interceptor_equipment_0:0 "Northrop P-61 Black Widow"
+MEX_jet_interceptor_equipment_0_short:0 "Northrop P-61 Black Widow"
+MEX_strat_bomber_equipment_0_desc:0 "While highly outdated, many pre-WWII bomber designs can be pulled out of mothballs to create relatively reliable propeller-driven strategic bombers. They will serve well in a pinch if no other options are available."
+MEX_strat_bomber_equipment_1_desc:0 "The strategic bomber saw much improvement during World War II. As fighters improved, so did the armament of our bombers. Larger engines also allow us to load even more ordinance and fuel into these massive machines. Despite how outdated they are, these old beasts can still pack a punch if needed."
+MEX_jet_strat_bomber_equipment_1_desc:0 "The addition of jet engines to our strategic bombers opens up vast opportunities. Our bombers now carry more, fly faster, and are more equipped than they have ever been. With a number of other improvements, these bombers can rain tons of destruction on cities thousands of kilometers away."
+MEX_jet_strat_bomber_equipment_2_desc:0 "Our newest generation of strategic bombers will have to adapt to the new and varied requirements of aerial warfare. This model will have improved range and speed, and its payload delivery will be substantially expanded in order to destroy targets with brutal effectiveness."
+MEX_jet_strat_bomber_equipment_3_desc:0 "The development of large-scale aircraft frames and the expansion of existing turboprop engine designs will enable us to fly planes as intercontinental as our ballistic payload. More importantly, it will enable us to reduce dependence on our allies' airbases - and keep our planes aloft for longer durations."
+MEX_jet_strat_bomber_equipment_4_desc:0 "The sweep-wing design: good for automated missiles - and now strategic bombers will use it to avoid enemy radar and anti-aircraft defenses. With advanced missile targeting systems in place, the latest generation of bombers promises a truly strategic leapfrog of conventional enemy air power - and a greater range, and effectiveness, than ever."
+MEX_jet_strat_bomber_equipment_5_desc:0 "The newest plane in our arsenal is more deadly than any plane before it. With a fully functional radar system, an improved shape, additional defensive countermeasures, and an awe-inspiring carrying capacity, there is no doubt that this is the masterpiece of our heavy aircraft."
+MEX_tac_stealth_equipment_1:0 "Lockheed F-117 Night Hawk"
+MEX_tac_stealth_equipment_1_desc:0 "Using a combination of reduced acoustic, infrared, visual, and radar signatures to avoid detection, these tactical bombers are designed as supporting aircraft in areas with dense anti-aircraft defenses."  
+MEX_tac_stealth_equipment_1_short:0 "Lockheed F-117 Night Hawk"
+MEX_tac_stealth_equipment_2:0 "Lockheed F-117B Night Hawk"
+MEX_tac_stealth_equipment_2_desc:0 "Various improvements to the methods of concealment has made this aircraft more versatile and more effective in executing precision strikes against targets that possess greater anti-aircraft measures."
+MEX_tac_stealth_equipment_2_short:0 "Lockheed F-117B Night Hawk"
+MEX_strat_stealth_equipment_1:0 "A-12 Avenger II"
+MEX_strat_stealth_equipment_1_desc:0 "While the reputation of Strategic Air Bombers is certainly not one of subtlety and stealth, the time has come to make it possible. With prototypes of radar jamming systems and resistant designs already showing promise, we have a chance to build a fleet of invisible and undetectable planes to strike terror into the hearts of our enemies."
+MEX_strat_stealth_equipment_1_short:0 "A-12 Avenger II"
+MEX_strat_stealth_equipment_2:0 "Northrop Grumman B-2 Spirit "
+MEX_strat_stealth_equipment_2_desc:0 "The bomber that may fly over the enemy's capital, sight unseen, until it drops its payload and dispersals back into the darkness has been long regarded as science fiction myth. Until now, that is."
+MEX_strat_stealth_equipment_2_short:0 "Northrop Grumman B-2 Spirit "
+MEX_scout_plane_equipment_1_desc:0 "Gathering intelligence on enemy troop movements and providing reports of enemy naval deployments has been the original mission for airplanes since their first deployment in the First World War."
+MEX_scout_plane_equipment_2_desc:0 "By bringing our spy planes into the jet age, we will improve their survivability and capabilities."
+MEX_scout_plane_equipment_3_desc:0 "By developing dedicated planes for aerial surveillance and long-range reconnaissance, we ensure that we gain and maintain an accurate picture of our opponent's intentions and capabilities."
+MEX_scout_plane_equipment_4_desc:0 "A plane developed specifically for photo reconnaissance. Relies primarily on speed and stealth to survive and will lose in any stand-up fight."
+MEX: "United Mexican States"
+MEX_DEF: "the United Mexican States"
+MEX_ADJ: "Mexican"
+MEX_ssexico: "United SSexican States"
+MEX_ssexico_DEF: "the United SSexican States"
+MEX_ssexico_ADG: "SSexican"
+MEX_ultramilitarism_party:0 "-"
+MEX_ultramilitarism_long:0 "-"
+MEX_national_socialism_long:0 "-"
+Stability: "[?MEX_the_kabuki_effect_effects_array^0|+=2%]\nGDP Growth: [?MEX_the_kabuki_effect_effects_array^2|=+%%]\nCivilian Spending Factor: [?MEX_the_kabuki_effect_effects_array^1|-=2%]\nPoverty Monthly Change: [?MEX_the_kabuki_effect_effects_array^3|=+]\nMonthly §KStimulation§!: [?MEX_the_kabuki_effect_effects_array^4|=+%%]\n--------------\nThe ruthless, cutthroat business scene of Japan has turned the destruction of Yasuda into the worst economic crisis in recent memory. And as Japan falls, so do its many subsidiaries that breathed life into the Mexican Miracle and fanned it to a mighty flame. The Mexican Miracle has taken a hit, but with careful planning, we can keep it in the game."
+MEX_Puebla.46: "Sent to No Good End"
+MEX_Puebla.47: "Sent to No Good End"
+MEX_kabuki_industralist_faction_locks_tt:0 "£mex_industrialists_texticon §wThe Industrialists§! decide where to place their §Ysupport§!, currently they support [ROOT.businessmen_preferred_president]\n\nFailing to sway £mex_industrialists_texticon §wThe Industrialists§! will §Rpenalise§! other §Yfaction's loyalty§!."
+MEX_kabuki_industralists_pick_sides:0 "£mex_industrialists_texticon §wThe Industrialists§! Choose Their Side"
+ MEX_get_law_tooltip: "[GetAssortedLawsDescMEX]"
  MEX_add_uncategorised_law_tt: "§F§W[GetAssortedLawsMEX]§! will be added to our assorted laws.§!"
  MEX_remove_uncategorised_law_tt: "§F§W[GetAssortedLawsMEX]§! will be removed from our assorted laws.§!"
-  
  MEX_IMP_law_0: "£GFX_mex_article27_texticon §BMexican Petroleum Institute§!"
  MEX_IMP_law_desc_0: "§FThe £GFX_mex_article27_texticon §BMexican Petroleum Institute§! (§BIMP§!) represents the great potential of technological investment in §KMexico§!. Since the nationalization and reorganization of the foreign oil industry under the Pemex umbrella in 1938, petroleum has dominated the §KMexican§! economy and is a significant source of revenue for the government. §BIMP§! was created to support this endeavor and modernize the §KMexican§! economy. The £GFX_mex_article27_texticon §BMexican Petroleum Institute§! conducts cutting-edge research and development into all branches of petroleum: exploration, extraction, transportation, refinement, and use. The §BInstitute§! seeks to train researchers, support them scientifically, and share their findings with the §KMexican§! petroleum industry.§!"
-
  MEX_current_constitution_law_0: "£GFX_mex_1917_constitution_texticon §KConstitution of 1917§!"
  MEX_current_constitution_law_desc_0: "§FThe ruling legal document of §ORevolutionary§! §KMexico§!. Created by the constitutionalist government of §qVenustiano Carranza§!. Designed to appeal to the people of §KMexico§! through far reaching reforms. One of the most §Eprogressive§! of its time, especially in its approach to agrarian issues, socialist means of production, and ownership. Also enshrines a great number of §Mpolitical freedoms§! including freedom of speech. Has been upheld and emplaced as the pinnacle of the §ORevolution§! ever since. However, successive governments have considered £GFX_mex_1917_constitution_texticon §Kthese articles§! as guidelines, not a binding legal document. Despite plenty of lip service, many presidents change or ignore it when convenient.§!"
-
  MEX_estrada_doctrine_law_0: "£GFX_mex_estrada_doctrine_texticon §lThe Estrada Doctrine§!"
  MEX_estrada_doctrine_law_desc_0: "§FThe founding principle of §KMexican§! foreign policy, the beliefs of Foreign Secretary §lGenaro Estrada Félix§! have been the lodestar of the nation. This doctrine expressed a distaste for the two issues that plagued §KMexico§! - nonrecognition and intervention. Supporting the sovereignty of other nations and rejecting intervention into their internal affairs have thus been the two main points of this £GFX_mex_estrada_doctrine_texticon §lphilosophy§!. And it has led to §KMexico§! being seen as an unbiased and neutral nation in the world at large. However, recent governments have favored an interpretation that says £UKR_reichskommissariat §rfascism§! is a fundamental threat to these principles and thus should be actively opposed.§!"
-
  MEX_article_130_law_0: "£GFX_mex_church_state_separation_texticon §OChurch-State Separation§!\n§YArt. 130§!"
  MEX_article_130_law_desc_0: "§FThis Article restricts the activities of §Ypriests§! in §KMexico§! - political and otherwise. Deemed necessary by revolutionaries long unhappy with §Yclerical influence§!. However, prior strict enforcement of this article led to large civil unrest, uprisings, and international condemnation - the §YCristero Wars§!. As such, by agreement with the £GFX_mex_church_state_separation_texticon §YChurch§! under the §OCárdenas§! and §mCamacho§! administrations, many provisions have not been enforced since 1938. They are still respected by the £GFX_mex_church_state_separation_texticon §YChurch§! and £GFX_mex_pri_texticon §Kgovernment§!, despite often being brought up as a sore spot in the history of the nation.§!"
-
  MEX_article_27_law_0: "£GFX_mex_article27_texticon §VNationalization of Oil and Electricity§!\n§YArt. 27§!"
  MEX_article_27_law_desc_0: "§FEstablishes the resources of the §Knation§! as the property of the §Knation§! and not of the individual person or corporation. Thus grants the state exclusive powers of monopolization. Implemented in response to foreign companies who harvested §KMexican§! resources with impunity, it is regarded as one of the most effective legal mechanisms to assert §KMexican§! sovereignty. Famously exercised in 1938 by President §OCárdenas§! to §Vexpropriate the oil industry§!, and recently modified by President §ELópez Mateos§! to facilitate the £GFX_mex_article27_texticon §Vnationalization of electricity.§!§!"
-
  MEX_penal_article_145_law_0: "£GFX_mex_social_dissolution_texticon §jLaw of Social Dissolution§!\n§YPenal Art. 145§!"
  MEX_penal_article_145_law_desc_0: "§FEstablishes £GFX_mex_social_dissolution_texticon §jSocial Dissolution§! - inciting unrest - as a criminal offense. Born of the fear of the rising tide of £UKR_reichskommissariat §rEuropean fascism§!, this §jlaw§! has been used since 1941 to clamp down on all enemies of the public, foreign and domestic. Exceptionally broad, covering all acts of speech and works of writing of a political nature. This §jAct§! has thus been used by the £GFX_mex_pri_texticon §nP§!§WR§!§xI§! to clamp down on any dissent the government deems dangerous or troublesome. Especially useful against the £mex_dw_pdlp_texticon §Xfar left§! and £mex_dw_uns_texticon §rfar right§!.§!"
-  
  MEX_the_corporatist_system_law_0: "£GFX_mex_corporatist_system_texticon §jThe Corporatist System§!"
  MEX_the_corporatist_system_law_desc_0: "§FThe £GFX_mex_corporatist_system_texticon §jcorporatist system§! in §KMexico§! was established in 1937 during the presidency of §OGeneral Lázaro Cárdenas del Río§!. Forming the §nP§!§WR§!§xM§!, Party of the Mexican Revolution, later to become the modern £GFX_mex_pri_texticon §nP§!§WR§!§xI§!, as a representative of the people through internal politicking between various interest groups, the £GFX_mex_corporatist_system_texticon §jcorporatist mechanism§! divides Mexican society into three sectors: i) the £mex_workers_texticon §xworkers§!, represented by the §xCTM (Confederation of Mexican Workers)§!; ii) the £mex_peasantry_texticon §rpeasants§!, represented by the §rCNC (National Peasant Confederation)§!; iii) the §wpopular§! §Qsector§!, a poorly-defined concept best represented as every profession other than £mex_peasantry_texticon §rpeasants§! and £mex_workers_texticon §xworkers§!, represented by the §wCN§!§QOP§! (§wConfederation of§! §QNational Popular Organizations§!).\n\nThe §xCTM§!, §rCNC§!, and §wCN§!§QOP§! were formed by merging together the disunited and chaotic labour scene in post-§ORevolution§! §KMexico§!. Today, these three §jcorporations§! represent every single union in §KMexico§!. As such, though the actual level of representation is very much subject to debate, they represent millions of members. Contrary to how leviathan-like the bureaucracy of these three bodies seems, the £GFX_mex_corporatist_system_texticon §jcorporatist system§! is a well-oiled machine. Those dual contradictory qualities make it crucial to continued £GFX_mex_pri_texticon §nP§!§WR§!§xI§! rule over the §KUnited Mexican States.§!"

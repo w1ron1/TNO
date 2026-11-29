@@ -6,18 +6,10 @@
  GER_COG_int: "Пакткомісія у Конго"
  GER_COG_int_DEF: "Пакткомісія у Конго"
  GER_COG_int_ADJ: "Конгольськ"
- 
- COG_USA_paternalism: "Тимчасовий уряд ОВН у Конго"
- COG_USA_paternalism_DEF: "Тимчасовий уряд ОВН у Конго"
- 
- USA_CAR_paternalism: "Центральноафриканська республіка"
- USA_CAR_paternalism_DEF: "Центральноафриканська республіка"
 
- MZB_USA_paternalism: "Східноафриканський тимчасовий уряд єдності"
- MZB_USA_paternalism_DEF: "Східноафриканський тимчасовий уряд єдності"
- 
- ANG_USA_paternalism: "Коаліційний уряд Анголи"
- ANG_USA_paternalism_DEF: "Коаліційний уряд Анголи"
+
+
+
 
  DEN_RK_paternalism: "Райхскомісаріят Данемарк"
  DEN_RK_paternalism_DEF: "Райхскомісаріят Данемарк"
@@ -56,28 +48,14 @@
  GRE_Kingdom_ADJ: "Грецьк"
 
 
- EGY_ITA_despotism_autonomy_italy_reliant: "Королівство Єгипет"
- EGY_ITA_despotism_autonomy_italy_reliant_DEF: "Королівство Єгипет"
- EGY_ITA_paternalism_autonomy_italy_reliant: "Королівство Єгипет"
- EGY_ITA_paternalism_autonomy_italy_reliant_DEF: "Королівство Єгипет"
 
  IEA_ITA_fascism_autonomy_italy_protectorate: "Східноафриканський протекторат"
  IEA_ITA_fascism_autonomy_italy_protectorate_DEF: "Східноафриканський протекторат"
- IEA_ITA_fascism_autonomy_italy_governate: "Італійська Східна Африка"
- IEA_ITA_fascism_autonomy_italy_governate_DEF: "Італійська Східна Африка"
- IEA_ITA_fascism_autonomy_italy_hefty_influence: "Італійська Східна Африка"
- IEA_ITA_fascism_autonomy_italy_hefty_influence_DEF: "Італійська Східна Африка"
  IEA_ITA_despotism_autonomy_italy_protectorate: "Східноафриканський протекторат"
  IEA_ITA_despotism_autonomy_italy_protectorate_DEF: "Східноафриканський протекторат"
- IEA_ITA_despotism_autonomy_italy_governate: "Італійська Східна Африка"
- IEA_ITA_despotism_autonomy_italy_governate_DEF: "Італійська Східна Африка"
- IEA_ITA_despotism_autonomy_italy_hefty_influence: "Італійська Східна Африка"
- IEA_ITA_despotism_autonomy_italy_hefty_influence_DEF: "Італійська Східна Африка"
 
  ILG_ITA_fascism_autonomy_italy_protectorate: "Алжирська військова територія"
  ILG_ITA_fascism_autonomy_italy_protectorate_DEF: "Алжирська військова територія"
- ILG_ITA_fascism_autonomy_italy_governate: "Алжирська військова територія"
- ILG_ITA_fascism_autonomy_italy_governate_DEF: "Алжирська військова територія"
  ILG_ITA_fascism_autonomy_italy_puppet: "Алжирська військова територія"
  ILG_ITA_fascism_autonomy_italy_puppet_DEF: "Алжирська військова територія"
 
@@ -94,31 +72,28 @@
  SLG_IBR_despotism_autonomy_integrated_puppet_DEF: "Алжирське військове командування"
  SLG_IBR_paternalism_autonomy_integrated_puppet: "Алжирське військове командування"
  SLG_IBR_paternalism_autonomy_integrated_puppet_DEF: "Алжирське військове командування"
- 
- RIF_postwar: "Морокська Республіка"
- RIF_postwar_DEF: "Морокська Республіка"
- RIF_postwar_ADJ: "Морокськ"
- 
+
+
  EGY_postwar_kingdom: "Королівство Єгипет"
  EGY_postwar_kingdom_DEF: "Королівство Єгипет"
  EGY_postwar_kingdom_ADJ: "Єгипетськ"
- 
+
  EGB_postwar: "Арабська Республіка Єгипет"
  EGB_postwar_DEF: "Арабська Республіка Єгипет"
  EGB_postwar_ADJ: "Єгипетськ"
- 
+
  SDS_postwar: "Соціалістична Республіка Судан"
  SDS_postwar_DEF: "Соціалістична Республіка Судан"
  SDS_postwar_ADJ: "Суданськ"
- 
+
  EGY_postwar: "Республіка Єгипет"
  EGY_postwar_DEF: "Республіка Єгипет"
  EGY_postwar_ADJ: "Єгипетськ"
- 
+
  EGQ_postwar: "Ісламська Держава Єгипет"
  EGQ_postwar_DEF: "Ісламська Держава Єгипет"
  EGQ_postwar_ADJ: "Єгипетськ"
- 
+
  SDF_postwar: "Держава Судан"
  SDF_postwar_DEF: "Держава Судан"
  SDF_postwar_ADJ: "Суданськ"
@@ -148,11 +123,11 @@
  GER_speidel: "Захісна зона Ґерманія"
  GER_speidel_DEF: "Захісна зона Ґерманія"
  GER_speidel_ADJ: "Німецьк"
- 
+
  RPO_protectorate: "Райхспротекторат Полен"
  RPO_protectorate_DEF: "Райхспротекторат Полен"
  RPO_protectorate_ADJ: "Польськ"
- 
+
  MAG_merc: "Республіка західна Аляска"
  MAG_merc_DEF: "Республіка західна Аляска"
  MAG_merc_ADJ: "Західно-Аляскінськ"
@@ -181,27 +156,27 @@
  CRO_Yugoslavia: "Югославія"
  CRO_Yugoslavia_DEF: "Республіка Югославія"
  CRO_Yugoslavia_ADJ: "Югославськ"
- 
+
  PRM_ANARCHY_paternalism: "Пермський антифашистський комітет"
  PRM_ANARCHY_paternalism_DEF: "Пермський антифашистський комітет"
  PRM_ANARCHY_paternalism_ADJ: "Пермськ"
- 
+
  SVR_ANARCHY_despotism: "Єкатіренбург"
- SVR_ANARCHY_despotism_ADJ: "Єкатіренбург"
  SVR_ANARCHY_despotism_DEF: "Єкатіренбурзьк"
- 
+ SVR_ANARCHY_despotism_ADJ: "Єкатіренбург"
+
  ZLT_ANARCHY_conservatism: "Нижній Тагіл"
  ZLT_ANARCHY_conservatism_DEF: "Нижній Тагіл"
  ZLT_ANARCHY_conservatism_ADJ: "Нижньо-тагільськ"
- 
+
  SAM_ANARCHY_progressivism: "Народна асамблея Самари"
  SAM_ANARCHY_progressivism_DEF: "Народна асамблея Самари"
  SAM_ANARCHY_progressivism_ADJ: "Самарськ"
- 
+
  VYT_ANARCHY_conservatism: "В'ятське князівство"
  VYT_ANARCHY_conservatism_DEF: "В'ятське князівство"
  VYT_ANARCHY_conservatism_ADJ: "В'ятськ"
- 
+
  GOR_ANARCHY_liberalism: "Вільне місто Нижній Новгород"
  GOR_ANARCHY_liberalism_DEF: "Вільне місто Нижній Новгород"
  GOR_ANARCHY_liberalism_ADJ: "Нижне-новгородськ"
@@ -213,7 +188,7 @@
  VOL_ANARCHY_liberal_conservatism: "Республіка Марі Ел"
  VOL_ANARCHY_liberal_conservatism_DEF: "Республіка Марі Ел"
  VOL_ANARCHY_liberal_conservatism_ADJ: "Марільськ"
- 
+
  VOR_ANARCHY_paternalism: "Челябінськ"
  VOR_ANARCHY_paternalism_DEF: "Челябінська Республіка"
  VOR_ANARCHY_paternalism_ADJ: "Челябінськ"
@@ -265,21 +240,21 @@
  PAL_DAPR: "Арабська Народна Республіка"
  PAL_DAPR_DEF: "Арабська Народна Республіка"
  PAL_DAPR_ADJ: "Арабськ"
- 
+
  JOR_HABASH: "Соціалістична Республіка Йорданії"
  JOR_HABASH_DEF: "Соціалістична Республіка Йорданії"
  JOR_HABASH_ADJ: "Йорданськ"
- 
+
  JOR_BEGIN: "Республіка Амман"
  JOR_BEGIN_DEF: "Республіка Амман"
  JOR_BEGIN_ADJ: "Амманськ"
- 
+
  JOR_PARTI: "Королівство Йорданія"
  JOR_PARTI_DEF: "Королівство Йорданія"
  JOR_PARTI_ADJ: "Йорданськ"
 
  ### Speer Cosmetic Tags ###
- 
+
  SGR_HOL_provisional_government: "Перехідний уряд Голландії"
  SGR_HOL_provisional_government_DEF: "Перехідний уряд Голландії"
 
@@ -288,7 +263,7 @@
 
  UKR_SGR: "Українська Національна Республіка"
  UKR_SGR_DEF: "Українська Національна Республіка"
- 
+
  POL_SGR_paternalism: "Польща"
  POL_SGR_paternalism_DEF: "Республіка Польща"
  POL_SGR_national_socialism: "Тимчасовий уряд у Польщі"
@@ -296,32 +271,32 @@
 
  BEL_SGR: "Райхскомісаріят Бельґієн-нордфранкрайх"
  BEL_SGR_DEF: "Райхскомісаріят Бельґієн-нордфранкрайх"
- 
+
  EST_SGR: "Балтійська конфедерація"
  EST_SGR_DEF: "Балтійська конфедерація"
- 
+
  OST_BLT: "Балтійська конфедерація"
  OST_BLT_DEF: "Балтійська конфедерація"
- 
+
  BLR_SGR: "Республіка Білорусь"
  BLR_SGR_DEF: "Республіка Білорусь"
 
  OST_BLT2: "Райхслянд Балтікум"
  OST_BLT2_DEF: "Райхслянд Балтікум"
- 
+
  BLR_SGR2: "Райхслянд Вейсрутеніен"
  BLR_SGR2_DEF: "Райхслянд Вейсрутеніен" 
- 
+
  POL_SGR2: "Райхслянд Полен"
  POL_SGR2_DEF: "Райхслянд Полен" 
- 
+
  UKR_SGR2: "Райхслянд Україна"
  UKR_SGR2_DEF: "Райхслянд Україна" 
- 
+
  CAU_SGR2: "Райхспротекторат Кауказєн"
  CAU_SGR2_DEF: "Райхспротекторат Кауказєн"
- 
- 
+
+
  ### Heydrich ###
  HGR_DEAD: "СС-Німеччина"
  HGR_DEAD_DEF: "СС-Німеччина"
@@ -335,20 +310,20 @@
  ILG_VICTORY_GOV: "Тимчасовий Алжирський уряд"
  ILG_VICTORY_GOV_ADJ: "Алжирськ"
  ILG_VICTORY_GOV_DEF: "Тимчасовий Алжирський уряд"
- 
+
  #SSRs
  PAU_ssr: "Німецька ССР"
  PAU_ssr_DEF: "Німецька Совєцька Соціалістична Республіка"
  PAU_ssr_ADJ: "Німецьк"
- 
+
  ONG_ssr: "Карело-фінська CСР"
  ONG_ssr_DEF: "Карело-фінська Совєцька Соціалістична Республіка"
  ONG_ssr_ADJ: "Карело-фінськ"
- 
+
  CAU_ssr: "Транскавказьська СФСР"
  CAU_ssr_DEF: "Транскавказьська Соціалістична Федеративна Совєцька Республіка"
  CAU_ssr_ADJ: "Транскавказьськ"
- 
+
  KAZ_ssr: "Казахська ССР"
  KAZ_ssr_DEF: "Казахська Совєцька Соціалістична Республіка"
  KAZ_ssr_ADJ: "Казахськ"
@@ -356,35 +331,35 @@
  TAJ_ssr: "Таджіцька ССР"
  TAJ_ssr_DEF: "Таджіцька Совєцька Соціалістична Республіка"
  TAJ_ssr_ADJ: "Таджіцьк"
- 
+
  UZB_ssr: "Узбекська ССР"
  UZB_ssr_DEF: "Узбекська Совєцька Соцілістична Республіка"
  UZB_ssr_ADJ: "Узбекськ"
- 
+
  KYR_ssr: "Киргизька ССР"
  KYR_ssr_DEF: "Киргизька Совєцька Соціалістична Республіка"
  KYR_ssr_ADJ: "Киргизьк"
- 
+
  TRK_ssr: "Туркменська ССР"
  TRK_ssr_DEF: "Туркменська Совєцька Соціалістична Республіка"
  TRK_ssr_ADJ: "Туркменськ"
- 
+
  EST_ssr: "Естоньська ССР"
  EST_ssr_DEF: "Естоньська Совєцька Соціалістична Республіка"
  EST_ssr_ADJ: "Естоньськ"
- 
+
  LIT_ssr: "Літвійська ССР"
  LIT_ssr_DEF: "Літвійська Совєцька Соціалістична Республіка"
  LIT_ssr_ADJ: "Літвійськ"
- 
+
  LAT_ssr: "Латвійська ССР"
  LAT_ssr_DEF: "Латвійська Совєцька Соціалістична Республіка"
  LAT_ssr_ADJ: "Латвійськ"
- 
+
  BLR_ssr: "Білоруська ССР"
  BLR_ssr_DEF: "Білоруська Совєцька Соціалістична Республіка"
  BLR_ssr_ADJ: "Білоруськ" 
- 
+
  UKR_ssr: "Українська ССР"
  UKR_ssr_DEF: "Українська Соціалістична Совєцька Республіка"
  UKR_ssr_ADJ: "Українськ"
@@ -394,19 +369,13 @@
 
  Speer_UKR_rejoined_peacefully: "Перехідний уряд в Україні"
  Speer_UKR_rejoined_peacefully_DEF: "Перехідний уряд в Україні"
- 
+
  #East African Cosmetic Tags#
- ETH_AMHARA: "Амхара"
- ETH_AMHARA_DEF: "Амхара"
- ETH_AMHARA_ADJ: "Амхарьськ"
- ORM_LIBERATIONFRONT: "Фронт звільнення Оромо"
- ORM_LIBERATIONFRONT_DEF: "Фронт звільнення Оромо"
- ORM_LIBERATIONFRONT_ADJ: "Оромськ"
- 
+
  #SPEER MOSKOWIEN COSMETIC TAGS#
  MCW_SGR: "Військовий округ Руссланд"
- MCW_SGR_DEF: "Військовий округ Руссланд"
  MCW_SGR_ADJ: "Руссландьськ"
+ MCW_SGR_DEF: "Військовий округ Руссланд"
  MCW_SGR_despotism: "Пакт комісія Руссланд"
  MCW_SGR_despotism_DEF: "Пакт комісія Руссланд"
 
@@ -416,9 +385,6 @@
  SGR_AZR_industry_UKR_speer_prov_government_national_socialism_DEF: "Бакуський адміністративний округ"
 
  #SPEER OSTLAND
- ostland_occupation_authority: "Рада з питань Остланду"
- ostland_occupation_authority_DEF: "Рада з питань Остланду"
- ostland_occupation_authority_ADJ: "Остландьськ"
 
  #PETROGRAD OKB
  OKB_OKB_fascism: "Верховне командування Санкт-Петербурга"
@@ -443,14 +409,11 @@
  ENG_HMMLR1: "Сполучене Королівство"
  ENG_HMMLR1_DEF: "Сполучене Королівство Великої Британії та Північної Ірландії"
  ENG_HMMLR1_ADJ: "Британськ"
- ENG_national_republic: "Національна Республіка Велика Британія"
- ENG_national_republic_DEF: "Національна Республіка Велика Британія"
- ENG_national_republic_ADJ: "Британськ"
- 
+
  ENG_MILITARY_COMMAND: "Англійське військове командування"
  ENG_MILITARY_COMMAND_DEF: "Англійське військове командування"
  ENG_MILITARY_COMMAND_ADJ: "Англійськ"
- 
+
  USA_you_really_fucked_up: "Сполученні Штати Америки"
  USA_you_really_fucked_up_DEF: "Сполученні Штати Америки"
  USA_you_really_fucked_up_ADJ: "Американськ"
@@ -466,19 +429,19 @@
  ENG_free_england_and_wales: "Королівство Англії та Уельсу"
  ENG_free_england_and_wales_DEF: "Королівство Англії та Уельсу"
  ENG_free_england_and_wales_ADJ: "Англійськ"
- 
+
  ENG_commonwealth_britain_old: "Співдружність Британії"
  ENG_commonwealth_britain_old_DEF: "Співдружність Британії"
  ENG_commonwealth_britain_old_ADJ: "Британськ"
- 
+
  ENG_commonwealth_england: "Співдружність Англії"
  ENG_commonwealth_england_DEF: "Співдружність Англії"
  ENG_commonwealth_england_ADJ: "Англійськ"
- 
+
  ENG_commonwealth_england_and_wales: "Співдружність Англії та Уельсу"
  ENG_commonwealth_england_and_wales_DEF: "Співдружність Англії та Уельсу"
  ENG_commonwealth_england_and_wales_ADJ: "Англійськ"
- 
+
  ENG_england_and_wales: "Королівство Англії та Уельсу"
  ENG_england_and_wales_DEF: "Королівство Англії та Уельсу"
  ENG_england_and_wales_ADJ: "Англійськ"
@@ -486,23 +449,23 @@
  # West Indies Federation
  WIN_unitary: "Карибський Союз"
  WIN_unitary_DEF: "Карибський Союз"
- WIN_unitary_liberalism: "Карибський Союз"
- WIN_unitary_liberalism_DEF: "Карибський Союз"
  WIN_unitary_progressivism: "Карибський Союз"
  WIN_unitary_progressivism_DEF: "Карибський Союз"
- WIN_unitary_ADJ: "Карибськ"
+ WIN_unitary_liberalism: "Карибський Союз"
+ WIN_unitary_liberalism_DEF: "Карибський Союз"
  WIN_unitary_conservatism: "Карибський Союз"
  WIN_unitary_conservatism_DEF: "Карибський Союз"
- 
+ WIN_unitary_ADJ: "Карибськ"
+
  WIN_federated: "Вест-Індська Співдружність"
  WIN_federated_DEF: "Вест-Індська Співдружність"
- WIN_federated_liberalism: "Вест-Індська Співдружність"
- WIN_federated_liberalism_DEF: "Вест-Індська Співдружність"
  WIN_federated_progressivism: "Вест-Індська Співдружність"
  WIN_federated_progressivism_DEF: "Вест-Індська Співдружність"
- WIN_federated_ADJ: "Вест-Індськ"
+ WIN_federated_liberalism: "Вест-Індська Співдружність"
+ WIN_federated_liberalism_DEF: "Вест-Індська Співдружність"
  WIN_federated_conservatism: "Вест-Індська Співдружність"
  WIN_federated_conservatism_DEF: "Вест-Індська Співдружність"
+ WIN_federated_ADJ: "Вест-Індськ"
 
  TRI_ECU_unitary: "Східнокарибський Союз"
  TRI_ECU_unitary_DEF: "Східнокарибський Союз"
@@ -603,28 +566,28 @@
  GUY_col: "Британська Гвіана"
  GUY_col_DEF: "Коронна колонія Британська Гвіана"
  GUY_col_ADJ: "гвіанськ"
- 
+
  ###PHILIPPINES
  FGB_PHI: "Третя Філіппінська Республіка"
  FGB_PHI_DEF: "Третя Республіка Філіппін"
  FGB_PHI_ADJ: "Філіппінськ"
- 
+
  PHI_JAP_Administration: "Сейфу Фіріпін Шото Рінджі"
  PHI_JAP_Administration_DEF: "Сейфу Фіріпін Шото Рінджі"
  PHI_JAP_Administration_ADJ: "Філіппінськ"
- 
+
  SPH_PRP: "Народна Республіка Філіппіни"
  SPH_PRP_DEF: "Народна Республіка Філіппіни"
  SPH_PRP_ADJ: "Філіппінськ"
- 
+
  SPH_Marcos: "Народна Республіка Філіппіни"
  SPH_Marcos_DEF: "Третя Республіка Філіппіни"
  SPH_Marcos_ADJ: "Філіппінськ"
- 
+
  PHI_UPH_Republic: "Республіка Філіппіни"
  PHI_UPH_Republic_DEF: "Республіка Філіппіни"
  PHI_UPH_Republic_ADJ: "Філіппінськ"
- 
+
  SPH_Coalition_Government: "Коаліційний уряд Філіппін"
  SPH_Coalition_Government_DEF: "Коаліційний уряд Республіки Філіппіни"
  SPH_Coalition_Government_ADJ: "Філіппінськ"
@@ -738,60 +701,40 @@ BRP_civil_war_DEF: "" # Амазонська анархія
  BUL_republic_paternalism_DEF: "Незалежна Республіка Болгарія"
  BUL_republic_ADJ: "Болгарськ"
 
+
  CLL_unification: "Республіка Колумбія"
  CLL_unification_DEF: "Республіка Колумбія"
  CLL_unification_ADJ: "Колумбійськ"
- CLL_Partisans: "Об'єднаний демократичний фронт"
- CLL_Partisans_DEF: "Об'єднаний демократичний фронт"
- CLL_CCW3: "Демократична Республіка Колумбія"
- CLL_CCW3_DEF: "Демократична Республіка Колумбія"
- 
- CCL_communist_coup: "Робітнича Республіка Колумбія"
- CCL_communist_coup_DEF: "Робітнича Республіка Колумбія"
- CCL_communist_coup_ADJ: "Колумбійськ"
 
  CLC_unification_despotist: "Конфедеративні міста Нової Гранади"
  CLC_unification_despotist_DEF: "Конфедеративні міста Нової Гранади"
- CLC_unification_fascist: "Держава Нова Гранада"
- CLC_unification_fascist_DEF: "Держава Нова Гранада"
- CLC_unification_national_socialism: "Католицька держава Нова Гранада"
- CLC_unification_national_socialism_DEF: "Католицька держава Нова Гранада"
  CLC_unification_catholic: "Католицька Республіка Нова Гранада"
  CLC_unification_catholic_DEF: "Католицька Республіка Нова Гранада"
- CLC_unification_ultranationalism: "Святе Королівство Нова Гранада"
- CLC_unification_ultranationalism_DEF: "Святе Королівство Нова Гранада"
- CLC_unification_ADJ: "Ново-гранадськ"
- CLC_CCW2: "Націонал-соціялістична ліга"
- CLC_CCW2_DEF: "Націонал-соціялістична ліга"
- CLC_Nazis: "Народна Держава Колумбія"
- CLC_Nazis_DEF: "Народна Держава Колумбія"
 
  CLD_unification: "Вільна Держава Колумбія"
  CLD_unification_DEF: "Вільна Держава Колумбія"
  CLD_unification_ADJ: "Колумбійськ"
- CLD_CCW3: "Боліваріанська Республіка Колумбія"
- CLD_CCW3_DEF: "Боліваріанська Республіка Колумбія"
- 
+
  KAZ_Tashenev: "Соціалістична Республіка Казахстан"
  KAZ_Tashenev_DEF: "Соціалістична Республіка Казахстан"
  KAZ_Tashenev_ADJ: "Казахськ"
- 
+
  KZR_Shchelokov_1: "Організація за збереження Совєцького Союзу"
  KZR_Shchelokov_1_DEF: "Організація за збереження Совєцького Союзу"
  KZR_Shchelokov_1_ADJ: "Російсько-Казахськ"
- 
+
  KZR_Shchelokov_2: "Алма-Атинська автономія"
  KZR_Shchelokov_2_DEF: "Алма-Атинська автономія"
  KZR_Shchelokov_2_ADJ: "Російсько-Казахськ"
- 
+
  KZR_Solomentsev: "Казахська Совєцька Соціалістична Республіка"
  KZR_Solomentsev_DEF: "Казахська Совєцька Соціалістична Республіка"
  KZR_Solomentsev_ADJ: "Російсько-Казахськ"
- 
+
  KAZ_Nurmagambetov_1: "Сили оборони Казахстану"
  KAZ_Nurmagambetov_1_DEF: "Сили оборони Казахстану"
  KAZ_Nurmagambetov_1_ADJ: "Казахськ"
- 
+
  KAZ_Nurmagambetov_2: "Республіка Казахстан"
  KAZ_Nurmagambetov_2_DEF: "Республіка Казахстан"
  KAZ_Nurmagambetov_2_ADJ: "Казахськ"
@@ -800,7 +743,7 @@ BRP_civil_war_DEF: "" # Амазонська анархія
  CME_PACIFICA_DEF: "Конфедеративні штати Бретань та Північна Кароліна"
  CME_PACIFICA_ADJ: "Бретаньськ-Каролінськ"
  CME_PACIFICA_party: "Головний комп'ютер Блок керування"
- 
+
  PAK_NWFP: "Північно-Західна прикордонна провінція"
  PAK_NWFP_DEF: "Північно-Західна прикордонна провінція"
  PAK_NWFP_ADJ: "пуштунськ"
@@ -812,3 +755,62 @@ BRP_civil_war_DEF: "" # Амазонська анархія
  PAK_DOMINION: "Домініон Пакистан"
  PAK_DOMINION_DEF: "Домініон Пакистан"
  PAK_DOMINION_ADJ: "пакистанськ"
+
+# ===== Рядки з UA, яких немає в EN (перенесено в кінець) =====
+ COG_USA_paternalism: "Тимчасовий уряд ОВН у Конго"
+ COG_USA_paternalism_DEF: "Тимчасовий уряд ОВН у Конго"
+ USA_CAR_paternalism: "Центральноафриканська республіка"
+ USA_CAR_paternalism_DEF: "Центральноафриканська республіка"
+ MZB_USA_paternalism: "Східноафриканський тимчасовий уряд єдності"
+ MZB_USA_paternalism_DEF: "Східноафриканський тимчасовий уряд єдності"
+ ANG_USA_paternalism: "Коаліційний уряд Анголи"
+ ANG_USA_paternalism_DEF: "Коаліційний уряд Анголи"
+ EGY_ITA_despotism_autonomy_italy_reliant: "Королівство Єгипет"
+ EGY_ITA_despotism_autonomy_italy_reliant_DEF: "Королівство Єгипет"
+ EGY_ITA_paternalism_autonomy_italy_reliant: "Королівство Єгипет"
+ EGY_ITA_paternalism_autonomy_italy_reliant_DEF: "Королівство Єгипет"
+ IEA_ITA_fascism_autonomy_italy_governate: "Італійська Східна Африка"
+ IEA_ITA_fascism_autonomy_italy_governate_DEF: "Італійська Східна Африка"
+ IEA_ITA_fascism_autonomy_italy_hefty_influence: "Італійська Східна Африка"
+ IEA_ITA_fascism_autonomy_italy_hefty_influence_DEF: "Італійська Східна Африка"
+ IEA_ITA_despotism_autonomy_italy_governate: "Італійська Східна Африка"
+ IEA_ITA_despotism_autonomy_italy_governate_DEF: "Італійська Східна Африка"
+ IEA_ITA_despotism_autonomy_italy_hefty_influence: "Італійська Східна Африка"
+ IEA_ITA_despotism_autonomy_italy_hefty_influence_DEF: "Італійська Східна Африка"
+ ILG_ITA_fascism_autonomy_italy_governate: "Алжирська військова територія"
+ ILG_ITA_fascism_autonomy_italy_governate_DEF: "Алжирська військова територія"
+ RIF_postwar: "Морокська Республіка"
+ RIF_postwar_DEF: "Морокська Республіка"
+ RIF_postwar_ADJ: "Морокськ"
+ ETH_AMHARA: "Амхара"
+ ETH_AMHARA_DEF: "Амхара"
+ ETH_AMHARA_ADJ: "Амхарьськ"
+ ORM_LIBERATIONFRONT: "Фронт звільнення Оромо"
+ ORM_LIBERATIONFRONT_DEF: "Фронт звільнення Оромо"
+ ORM_LIBERATIONFRONT_ADJ: "Оромськ"
+ ostland_occupation_authority: "Рада з питань Остланду"
+ ostland_occupation_authority_DEF: "Рада з питань Остланду"
+ ostland_occupation_authority_ADJ: "Остландьськ"
+ ENG_national_republic: "Національна Республіка Велика Британія"
+ ENG_national_republic_DEF: "Національна Республіка Велика Британія"
+ ENG_national_republic_ADJ: "Британськ"
+ CLL_Partisans: "Об'єднаний демократичний фронт"
+ CLL_Partisans_DEF: "Об'єднаний демократичний фронт"
+ CLL_CCW3: "Демократична Республіка Колумбія"
+ CLL_CCW3_DEF: "Демократична Республіка Колумбія"
+ CCL_communist_coup: "Робітнича Республіка Колумбія"
+ CCL_communist_coup_DEF: "Робітнича Республіка Колумбія"
+ CCL_communist_coup_ADJ: "Колумбійськ"
+ CLC_unification_fascist: "Держава Нова Гранада"
+ CLC_unification_fascist_DEF: "Держава Нова Гранада"
+ CLC_unification_national_socialism: "Католицька держава Нова Гранада"
+ CLC_unification_national_socialism_DEF: "Католицька держава Нова Гранада"
+ CLC_unification_ultranationalism: "Святе Королівство Нова Гранада"
+ CLC_unification_ultranationalism_DEF: "Святе Королівство Нова Гранада"
+ CLC_unification_ADJ: "Ново-гранадськ"
+ CLC_CCW2: "Націонал-соціялістична ліга"
+ CLC_CCW2_DEF: "Націонал-соціялістична ліга"
+ CLC_Nazis: "Народна Держава Колумбія"
+ CLC_Nazis_DEF: "Народна Держава Колумбія"
+ CLD_CCW3: "Боліваріанська Республіка Колумбія"
+ CLD_CCW3_DEF: "Боліваріанська Республіка Колумбія"
