@@ -8,19 +8,19 @@ POLITICS_MASANOBU_TSUJI_DESC:0 "Якщо комусь варто було б з�
 #Nation names
 GAN:0 "Північно-Західне командування безпеки"
 GAN_DEF:0 "Північно-Західне командування безпеки"
-GAN_ADJ:0 "китайськ."
+GAN_ADJ:0 "Китайськ"
 
-GAN:0 "Сейхоку Хомеґун"
-GAN_DEF:0 "Сейхоку Хомеґун"
-GAN_ADJ:0 "Японськ"
 
 #PartyNames
+ GAN_JAP: "Сейхоку Хоменґун"
+ GAN_JAP_DEF: "Сейхоку Хоменґун"
+ GAN_JAP_ADJ: "Японськ"
 GAN_despotism_party:0 "Прихильники Кліки Ма"
-GAN_despotism_party_long:0 "Прихильники Кліки Ма"
+GAN_despotism_party_long:0 "Національна армія Республіки Китай"
 GAN_fascism_party:0 "Місцеві колаборанти"
 GAN_fascism_party_long:0 "Місцеві колаборанти"
-GAN_ultranationalism_party:0 "ІЯА"
-GAN_ultranationalism_party_long:0 "Імперська Японська армія"
+GAN_ultranationalism_party:0 "ІАЯ"
+GAN_ultranationalism_party_long:0 "Імперська армія Японії"
 
 GAN_Zhang_Lanfeng: "Чжан Ланьфен"
 GAN_tsuji_masanobu:0 "Цуджі Масанобу"
