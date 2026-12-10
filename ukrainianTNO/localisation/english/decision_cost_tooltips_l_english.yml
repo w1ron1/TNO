@@ -2,141 +2,155 @@
 
  decision_cost_army_xp_dynamic: "£army_experience [?t_army_xp|Y0]"
  decision_cost_army_xp_dynamic_blocked: "£army_experience [?t_army_xp|R0]"
- decision_cost_army_xp_dynamic_tooltip: "§FIt costs £army_experience [?t_army_xp|Y0] to take this decision§!"
+ decision_cost_army_xp_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £army_experience [?t_army_xp|Y0]§!"
 
  decision_cost_navy_xp_dynamic: "£navy_experience [?t_navy_xp|Y0]"
  decision_cost_navy_xp_dynamic_blocked: "£navy_experience [?t_navy_xp|R0]"
- decision_cost_navy_xp_dynamic_tooltip: "§FIt costs £navy_experience [?t_navy_xp|Y0] to take this decision§!"
+ decision_cost_navy_xp_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £navy_experience [?t_navy_xp|Y0]§!"
 
  decision_cost_air_xp_dynamic: "£air_experience [?t_air_xp|Y0]"
  decision_cost_air_xp_dynamic_blocked: "£air_experience [?t_air_xp|R0]"
- decision_cost_air_xp_dynamic_tooltip: "§FIt costs £air_experience [?t_air_xp|Y0] to take this decision§!"
+ decision_cost_air_xp_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £air_experience [?t_air_xp|Y0]§!"
 
  decision_cost_cp_dynamic: "£command_power [?t_cp_check|Y0]"
  decision_cost_cp_dynamic_blocked: "£command_power [?t_cp_check|R0]"
- decision_cost_cp_dynamic_tooltip: "§FIt costs £command_power [?t_cp_check|Y0] to take this decision§!"
+ decision_cost_cp_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £command_power [?t_cp_check|Y0]§!"
 
  decision_cost_cp_pp_dynamic: "£command_power [?t_cp_check|Y0] £political_power_texticon [?t_pp_check|Y0]"
  decision_cost_cp_pp_dynamic_blocked: "£command_power [?t_cp_check|R0] £political_power_texticon [?t_pp_check|R0]"
- decision_cost_cp_pp_dynamic_tooltip: "§FIt costs £command_power [?t_cp_check|Y0] and £political_power_texticon [?t_pp_check|Y0] to take this decision§!"
+ decision_cost_cp_pp_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £command_power [?t_cp_check|Y0] та £political_power_texticon [?t_pp_check|Y0]§!"
 
  decision_cost_cp_inf_eq_dynamic: "£command_power [?t_cp_check|Y0] £weapon_icon [?t_inf_eq_check|Y0]"
  decision_cost_cp_inf_eq_dynamic_blocked: "£command_power [?t_cp_check|R0] £weapon_icon [?t_inf_eq_check|R0]"
- decision_cost_cp_inf_eq_dynamic_tooltip: "§FIt costs £command_power [?t_cp_check|Y0] and £weapon_icon [?t_inf_eq_check|Y0] to take this decision§!"
+ decision_cost_cp_inf_eq_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £command_power [?t_cp_check|Y0] та £weapon_icon [?t_inf_eq_check|Y0]§!"
 
  decision_cost_pp_inf_eq_dynamic: "£political_power_texticon [?t_pp_check|Y0] £weapon_icon [?t_inf_eq_check|Y0]"
  decision_cost_pp_inf_eq_dynamic_blocked: "£political_power_texticon [?t_pp_check|R0] £weapon_icon [?t_inf_eq_check|R0]"
- decision_cost_pp_inf_eq_dynamic_tooltip: "§FIt costs £political_power_texticon [?t_pp_check|Y0] and £weapon_icon [?t_inf_eq_check|Y0] to take this decision§!"
+ decision_cost_pp_inf_eq_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £political_power_texticon [?t_pp_check|Y0] та £weapon_icon [?t_inf_eq_check|Y0]§!"
 
  decision_cost_pp_m_dynamic: "£political_power_texticon [?t_pp_check|Y0] §Y$$[?t_m_check]M§!"
  decision_cost_pp_m_dynamic_blocked: "£political_power_texticon [?t_pp_check|R0] §R$$[?t_m_check]M§!"
- decision_cost_pp_m_dynamic_tooltip: "§FIt costs £political_power_texticon [?t_pp_check|Y0] and §Y$$[?t_m_check]M§! to take this decision§!"
+ decision_cost_pp_m_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £political_power_texticon [?t_pp_check|Y0] та §Y$$[?t_m_check]M§!§!"
 
  decision_cost_m_dynamic: "§Y$$[?t_m_check]M§!"
  decision_cost_m_dynamic_blocked: "§R$$[?t_m_check]M§!"
- decision_cost_m_dynamic_tooltip: "§FIt costs §Y$$[?t_m_check]M§! to take this decision§!"
+ decision_cost_m_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно §Y$$[?t_m_check]M§!§!"
 
  decision_cost_cp_m_dynamic: "£command_power [?t_cp_check|Y0] §Y$$[?t_m_check]M§!"
  decision_cost_cp_m_dynamic_blocked: "£command_power [?t_cp_check|R0] §R$$[?t_m_check]M§!"
- decision_cost_cp_m_dynamic_tooltip: "§FIt costs £command_power [?t_cp_check|Y0] and §Y$$[?t_m_check]M§! to take this decision§!"
+ decision_cost_cp_m_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £command_power [?t_cp_check|Y0] та §Y$$[?t_m_check]M§!§!"
 
  decision_cost_cp_pp_m_dynamic: "£command_power [?t_cp_check|Y0] £political_power_texticon [?t_pp_check|Y0] §Y$$[?t_m_check]M§!"
  decision_cost_cp_pp_m_dynamic_blocked: "£command_power [?t_cp_check|R0] £political_power_texticon [?t_pp_check|R0] §R$$[?t_m_check]M§!"
- decision_cost_cp_pp_m_dynamic_tooltip: "§FIt costs £command_power [?t_cp_check|Y0], £political_power_texticon [?t_pp_check|Y0], and §Y$$[?t_m_check]M§! to take this decision§!"
+ decision_cost_cp_pp_m_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £command_power [?t_cp_check|Y0], £political_power_texticon [?t_pp_check|Y0] та §Y$$[?t_m_check]M§!§!"
 
  decision_cost_inf_eq_dynamic: "£weapon_icon [?t_inf_eq_check|Y0]"
  decision_cost_inf_eq_dynamic_blocked: "£weapon_icon [?t_inf_eq_check|R0]"
- decision_cost_inf_eq_dynamic_tooltip: "§FIt costs £weapon_icon [?t_inf_eq_check|Y0] to take this decision§!"
+ decision_cost_inf_eq_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £weapon_icon [?t_inf_eq_check|Y0]§!"
 
  decision_cost_convoys_dynamic: "£GFX_convoy_texticon [?t_convoy_check|Y0]"
  decision_cost_convoys_dynamic_blocked: "£GFX_convoy_texticon [?t_convoy_check|R0]"
- decision_cost_convoys_dynamic_tooltip: "§FIt costs £GFX_convoy_texticon [?t_convoy_check|Y0] to take this decision§!"
+ decision_cost_convoys_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £GFX_convoy_texticon [?t_convoy_check|Y0]§!"
 
  decision_cost_cp_convoys_dynamic: "£command_power [?t_cp_check|Y0] £GFX_convoy_texticon [?t_convoy_check|Y0]"
  decision_cost_cp_convoys_dynamic_blocked: "£command_power [?t_cp_check|R0] £GFX_convoy_texticon [?t_convoy_check|R0]"
- decision_cost_cp_convoys_dynamic_tooltip: "§FIt costs £command_power [?t_cp_check|Y0] and £GFX_convoy_texticon [?t_convoy_check|Y0] to take this decision§!"
+ decision_cost_cp_convoys_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £command_power [?t_cp_check|Y0] та £GFX_convoy_texticon [?t_convoy_check|Y0]§!"
 
  decision_cost_cp_pp_convoys_dynamic: "£command_power [?t_cp_check|Y0] £political_power_texticon [?t_pp_check|Y0] £GFX_convoy_texticon [?t_convoy_check|Y0]"
  decision_cost_cp_pp_convoys_dynamic_blocked: "£command_power [?t_cp_check|R0] £political_power_texticon [?t_pp_check|R0] £GFX_convoy_texticon [?t_convoy_check|R0]"
- decision_cost_cp_pp_convoys_dynamic_tooltip: "§FIt costs £command_power [?t_cp_check|Y0], £political_power_texticon [?t_pp_check|Y0], and £GFX_convoy_texticon [?t_convoy_check|Y0] to take this decision§!"
+ decision_cost_cp_pp_convoys_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £command_power [?t_cp_check|Y0], £political_power_texticon [?t_pp_check|Y0] та £GFX_convoy_texticon [?t_convoy_check|Y0]§!"
 
  decision_cost_cp_pp_inf_eq_dynamic: "£command_power [?t_cp_check|Y0] £political_power_texticon [?t_pp_check|Y0] £weapon_icon [?t_inf_eq_check|Y0]"
  decision_cost_cp_pp_inf_eq_dynamic_blocked: "£command_power [?t_cp_check|R0] £political_power_texticon [?t_pp_check|R0] £weapon_icon [?t_inf_eq_check|R0]"
- decision_cost_cp_pp_inf_eq_dynamic_tooltip: "§FIt costs £command_power [?t_cp_check|Y0], £political_power_texticon [?t_pp_check|Y0], and £weapon_icon [?t_inf_eq_check|Y0] to take this decision§!"
+ decision_cost_cp_pp_inf_eq_dynamic_tooltip: "§FДля ухвалення цього рішення потрібно £command_power [?t_cp_check|Y0], £political_power_texticon [?t_pp_check|Y0] та £weapon_icon [?t_inf_eq_check|Y0]§!"
 
  decision_cost_PP_infiltration_cp: "£command_power [?PPI_infiltration_cost|Y0]"
  decision_cost_PP_infiltration_cp_blocked: "£command_power [?PPI_infiltration_cost|R0]"
- decision_cost_PP_infiltration_cp_tooltip: "§FIt costs £command_power [?PPI_infiltration_cost|Y0] to take this decision§!"
+ decision_cost_PP_infiltration_cp_tooltip: "§FДля ухвалення цього рішення потрібно £command_power [?PPI_infiltration_cost|Y0]§!"
 
  decision_cost_PP_counteract_cp: "£command_power [?PPI_counteract_cost|Y0]"
  decision_cost_PP_counteract_cp_blocked: "£command_power [?PPI_counteract_cost|R0]"
- decision_cost_PP_counteract_cp_tooltip: "§FIt costs £command_power [?PPI_counteract_cost|Y0] to take this decision§!"
+ decision_cost_PP_counteract_cp_tooltip: "§FДля ухвалення цього рішення потрібно £command_power [?PPI_counteract_cost|Y0]§!"
 
  decision_cost_2_cp_5_pp: "£command_power §Y2§! £political_power_texticon §Y5§!"
  decision_cost_2_cp_5_pp_blocked: "£command_power §R2§! £political_power_texticon §R5§!"
- decision_cost_2_cp_5_pp_tooltip: "§FIt costs £command_power §Y2§! and £political_power_texticon §Y5§! to take this decision§!"
+ decision_cost_2_cp_5_pp_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y2§! та £political_power_texticon §Y5§!§!"
 
  decision_cost_3_cp: "£command_power §Y3§!"
  decision_cost_3_cp_blocked: "£command_power §R3§!"
- decision_cost_3_cp_tooltip: "§FIt costs £command_power §Y3§! to take this decision§!"
+ decision_cost_3_cp_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y3§!§!"
 
  decision_cost_5_cp: "£command_power §Y5§!"
  decision_cost_5_cp_blocked: "£command_power §R5§!"
- decision_cost_5_cp_tooltip: "§FIt costs £command_power §Y5§! to take this decision§!"
+ decision_cost_5_cp_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y5§!§!"
 
  decision_cost_5_cp_50_sup_eq: "£command_power §Y5§! £support_eq_texticon §Y50§!"
  decision_cost_5_cp_50_sup_eq_blocked: "£command_power §R5§! £support_eq_texticon §R50§!"
- decision_cost_5_cp_50_sup_eq_tooltip: "§FIt costs £command_power §Y5§! and £support_eq_texticon §Y50§! to take this decision§!"
+ decision_cost_5_cp_50_sup_eq_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y5§! та £support_eq_texticon §Y50§!§!"
 
  decision_cost_5_cp_100_inf_eq_50_sup_eq: "£command_power §Y5§! £weapon_icon §Y100§! £support_eq_texticon §Y50§!"
  decision_cost_5_cp_100_inf_eq_50_sup_eq_blocked: "£command_power §R5§! £weapon_icon §R100§! £support_eq_texticon §R50§!"
- decision_cost_5_cp_100_inf_eq_50_sup_eq_tooltip: "§FIt costs £command_power §Y5§!, £weapon_icon §Y100§!, and £support_eq_texticon §Y50§! to take this decision§!"
+ decision_cost_5_cp_100_inf_eq_50_sup_eq_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y5§!, £weapon_icon §Y100§! та £support_eq_texticon §Y50§!§!"
 
  decision_cost_5_cp_35_pp_1000_inf_eq: "£command_power §Y5§! £political_power_texticon §Y35§! £weapon_icon §Y1000§!"
  decision_cost_5_cp_35_pp_1000_inf_eq_blocked: "£command_power §R5§! £political_power_texticon §R35§! £weapon_icon §R1000§!"
- decision_cost_5_cp_35_pp_1000_inf_eq_tooltip: "§FIt costs £command_power §Y5§!, £political_power_texticon §Y35§!, and £weapon_icon §Y1000§! to take this decision§!"
+ decision_cost_5_cp_35_pp_1000_inf_eq_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y5§!, £political_power_texticon §Y35§! та £weapon_icon §Y1000§!§!"
 
  decision_cost_10_pp_500_inf_eq: "£political_power_texticon §Y10§! £weapon_icon §Y500§!"
  decision_cost_10_pp_500_inf_eq_blocked: "£political_power_texticon §R10§! £weapon_icon §R500§!"
- decision_cost_10_pp_500_inf_eq_tooltip: "§FIt costs £political_power_texticon §Y10§! and £weapon_icon §Y500§! to take this decision§!"
+ decision_cost_10_pp_500_inf_eq_tooltip: "§FДля ухвалення цього рішення потрібно £political_power_texticon §Y10§! та £weapon_icon §Y500§!§!"
 
  decision_cost_10_cp: "£command_power §Y10§!"
  decision_cost_10_cp_blocked: "£command_power §R10§!"
- decision_cost_10_cp_tooltip: "§FIt costs £command_power §Y10§! to take this decision§!"
+ decision_cost_10_cp_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y10§!§!"
 
  decision_cost_15_cp: "£command_power §Y15§!"
  decision_cost_15_cp_blocked: "£command_power §R15§!"
- decision_cost_15_cp_tooltip: "§FIt costs £command_power §Y15§! to take this decision§!"
+ decision_cost_15_cp_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y15§!§!"
  decision_cost_15_cp_5_pp: "£command_power §Y15§! £political_power_texticon §Y5§!"
  decision_cost_15_cp_5_pp_blocked: "£command_power §R15§! £political_power_texticon §R5§!"
+ decision_cost_15_cp_5_pp_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y15§! та £political_power_texticon §Y5§!§!"
  decision_cost_15_cp_35_pp_500_inf_eq: "£command_power §Y15§! £political_power_texticon §Y35§! £weapon_icon §Y500§!"
  decision_cost_15_cp_35_pp_500_inf_eq_blocked: "£command_power §R15§! £political_power_texticon §R35§! £weapon_icon §R500§!"
 
+ decision_cost_15_cp_35_pp_500_inf_eq_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y15§!, £political_power_texticon §Y35§! та £weapon_icon §Y500§!§!"
  decision_cost_4_cp_120_inf_eq: "£command_power §Y4§! £weapon_icon §Y120§!" # TODO add a dynamic one
  decision_cost_4_cp_120_inf_eq_blocked: "£command_power §R4§! £weapon_icon §R120§!"
+ decision_cost_4_cp_120_inf_eq_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y4§! та £weapon_icon §Y120§!§!"
  decision_cost_5_cp_100_inf_eq_10_m: "£command_power §Y5§! §Y$$10M§! £weapon_icon §Y100§!"
  decision_cost_5_cp_100_inf_eq_10_m_blocked: "£command_power §R5§! §R$$10M§! £weapon_icon §R100§!"
- decision_cost_5_cp_250_inf_eq: "£command_power §Y5§! £weapon_icon §Y100§!" # TODO add a dynamic one
+ decision_cost_5_cp_100_inf_eq_10_m_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y5§!, §Y$$10M§! та £weapon_icon §Y100§!§!"
+ decision_cost_5_cp_250_inf_eq: "£command_power §Y5§! £weapon_icon §Y250§!" # TODO add a dynamic one
  decision_cost_5_cp_250_inf_eq_blocked: "£command_power §R5§! £weapon_icon §R250§!"
+ decision_cost_5_cp_250_inf_eq_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y5§! та £weapon_icon §Y250§!§!"
  decision_cost_5_cp_750_inf_eq: "£command_power §Y5§! £weapon_icon §Y750§!"
  decision_cost_5_cp_750_inf_eq_blocked: "£command_power §R5§! £weapon_icon §R750§!"
+ decision_cost_5_cp_750_inf_eq_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y5§! та £weapon_icon §Y750§!§!"
  decision_cost_5_cp_1000_inf_eq: "£command_power §Y5§! £weapon_icon §Y1000§!"
  decision_cost_5_cp_1000_inf_eq_blocked: "£command_power §R5§! £weapon_icon §R1000§!"
+ decision_cost_5_cp_1000_inf_eq_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y5§! та £weapon_icon §Y1000§!§!"
  decision_cost_10_cp_500_inf_eq: "£command_power §Y10§! £weapon_icon §Y500§!"
  decision_cost_10_cp_500_inf_eq_blocked: "£command_power §R10§! £weapon_icon §R500§!"
+ decision_cost_10_cp_500_inf_eq_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y10§! та £weapon_icon §Y500§!§!"
  decision_cost_10_cp_750_inf_eq: "£command_power §Y10§! £weapon_icon §Y750§!"
  decision_cost_10_cp_750_inf_eq_blocked: "£command_power §R10§! £weapon_icon §R750§!"
+ decision_cost_10_cp_750_inf_eq_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y10§! та £weapon_icon §Y750§!§!"
  decision_cost_10_cp_1000_inf_eq: "£command_power §Y10§! £weapon_icon §Y1000§!"
  decision_cost_10_cp_1000_inf_eq_blocked: "£command_power §R10§! £weapon_icon §R1000§!"
+ decision_cost_10_cp_1000_inf_eq_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y10§! та £weapon_icon §Y1000§!§!"
  decision_cost_10_cp_2000_inf_eq: "£command_power §Y10§! £weapon_icon §Y2000§!"
  decision_cost_10_cp_2000_inf_eq_blocked: "£command_power §R10§! £weapon_icon §R2000§!"
+ decision_cost_10_cp_2000_inf_eq_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y10§! та £weapon_icon §Y2000§!§!"
  decision_cost_15_cp_2000_inf_eq: "£command_power §Y15§! £weapon_icon §Y2000§!"
  decision_cost_15_cp_2000_inf_eq_blocked: "£command_power §R15§! £weapon_icon §R2000§!"
+ decision_cost_15_cp_2000_inf_eq_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y15§! та £weapon_icon §Y2000§!§!"
  decision_cost_25_cp_750_inf_eq: "£command_power §Y25§! £weapon_icon §Y750§!"
  decision_cost_25_cp_750_inf_eq_blocked: "£command_power §R25§! £weapon_icon §R750§!"
+ decision_cost_25_cp_750_inf_eq_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y25§! та £weapon_icon §Y750§!§!"
  decision_cost_15_cp_150_at: "£command_power §Y15§! £weapon_icon §Y150§!"
  decision_cost_15_cp_150_at_blocked: "£command_power §R15§! £weapon_icon §R150§!"
 
+ decision_cost_15_cp_150_at_tooltip: "§FДля ухвалення цього рішення потрібно £command_power §Y15§! та £weapon_icon §Y150§!§!"
  decision_cost_20_cp: "£command_power §Y20§!"
  decision_cost_20_cp_blocked: "£command_power §R20§!"
  decision_cost_20_cp_5_pp: "£command_power §Y20§! £political_power_texticon §Y5§!"
@@ -622,14 +636,14 @@
  decision_cost_50_bbg_blocked: "£GFX_bbg_texticon §R50§!"
 
  ## Bormann-specific
- decision_cost_N_ref_support: "££SGR_NSDAP_Speerite [?N|Y0]"
- decision_cost_N_ref_support_blocked: "££SGR_NSDAP_Speerite [?N|R0]"
+ decision_cost_N_ref_support: "£SGR_NSDAP_Speerite [?N|Y0]"
+ decision_cost_N_ref_support_blocked: "£SGR_NSDAP_Speerite [?N|R0]"
 
- decision_cost_N_orth_support: "££SGR_NSDAP_Reactionary [?N|Y0]"
- decision_cost_N_orth_support_blocked: "££SGR_NSDAP_Reactionary [?N|R0]"
+ decision_cost_N_orth_support: "£SGR_NSDAP_Reactionary [?N|Y0]"
+ decision_cost_N_orth_support_blocked: "£SGR_NSDAP_Reactionary [?N|R0]"
 
- decision_cost_N_reac_support: "££BOR_NSDAP_Reactionary [?N|Y0]"
- decision_cost_N_reac_support_blocked: "££BOR_NSDAP_Reactionary [?N|R0]"
+ decision_cost_N_reac_support: "£BOR_NSDAP_Reactionary [?N|Y0]"
+ decision_cost_N_reac_support_blocked: "£BOR_NSDAP_Reactionary [?N|R0]"
 
  ## Mexico-specific
  decision_cost_1_doctor_intern_radicalism: " £GFX_DoctorsStrike_doctors £GFX_DoctorsStrike_interns §Y1§!"
@@ -746,5 +760,7 @@
  decision_cost_N_expertise_money: "£GFX_expertise [?N|Y0%%] §Y$$[?M|0]M§!"
  decision_cost_N_expertise_money_blocked: "£GFX_expertise [?N|R0%%] §R$$[?M|0]M§!"
 
+ decision_cost_N_expertise_money_tooltip: "§FДля ухвалення цього рішення потрібно £GFX_expertise [?Y|R0%%] та §Y$$[?M|0]M§!§!"
  decision_cost_N_expertise_cp: "£GFX_expertise [?N|Y0%%] £command_power [?N|Y0]"
  decision_cost_N_expertise_cp_blocked: "£GFX_expertise [?N|R0%%] £command_power [?N|R0]"
+ decision_cost_N_expertise_cp_tooltip: "§FДля ухвалення цього рішення потрібно £GFX_expertise [?Y|R0%%] та £command_power [?N|Y0]§!"

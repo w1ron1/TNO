@@ -17,7 +17,7 @@
  POLITICS_POPULARITY:0 "§BПопулярність: §H$VALUE|2$%§!§!"
  POLITICS_POPULARITY_INCREASE_SPY:0 "$SPY|H$ збільшує популярність (§H$VALUE|2$%§! weekly)"
  POLITICS_IDEOLOGY_POPULARITY_CHANGE:0 "Змінити популярність $IDEOLOGY$: $VALUE|+=2%$"
- POLITICS_SCORE:0 "§BTotal Score: $VALUE|0H$§!"
+ POLITICS_SCORE:0 "§BЗагальний рахунок: $VALUE|0H$§!"
  POLITICS_IDEA_WINDOW:0 "Керувати урядом"
  POLITICS_ADD_IDEA:0 "§GКлацніть, щоб додати $GROUP|H$§!"
  POLITICS_INVALID_IDEA_REMOVED:0 "§HНедійсну ідею $IDEA|R$ видалено§!"
