@@ -35,12 +35,12 @@ SGR_econgui_member_overview:0 "ОГЛЯД ЧЛЕНІВ"
 SGR_ZVmembers_GDP:0 "§G$[THIS.Get_GDP_topbar]§!"
 SGR_ZVMembers_text:0 "Члени: [?ZV_Members^num|Y0]"
 
-SGR_econ_overview:0 "Цолльферайн офіційно є спільним ринком між більшістю націй і територій, що входять до §gАйнхайтспакт§!. Дефакто, це економічна сфера §gНімеччини§!, оскільки практично вся східноєвропейська промисловість належить німцям, через те, що східні райхскомісаріати були нічим іншим як колоніальними адміністраціями Німеччини до недавнього часу. §RGeneralplan Ost§! та інші дурні плани зруйнували економіку сходу; однак, потенціал у ресурсах і робочій силі залишається. З скасуванням рабства і величезними інвестиціями на сході, §QЦолльферайн§! може стати однією з найбільших економічних блоків у світі.\n\nДля §gНімеччини§! мати майбутнє, вона повинна."
+SGR_econ_overview:0 "§QЦолльферайн§! офіційно є спільним ринком між більшістю націй і територій, що входять до §gАйнхайтспакт§!. Дефакто, це економічна сфера §gНімеччини§!, оскільки практично вся східноєвропейська промисловість належить німцям, через те, що східні райхскомісаріати були нічим іншим як колоніальними адміністраціями Німеччини до недавнього часу. §RGeneralplan Ost§! та інші дурні плани зруйнували економіку сходу; однак, потенціал у ресурсах і робочій силі залишається. З скасуванням рабства і величезними інвестиціями на сході, §QЦолльферайн§! може стати однією з найбільших економічних блоків у світі.\n\nДля §gНімеччини§! мати майбутнє, вона повинна."
 
 #Zollverein Decision Category things
 
 SGR_Zollverein_members_investment_category:0 "Цолльферайні"
-SGR_Zollverein_members_investment_category_desc:0 "\n\n\n\n\n\n§QTOTAL BUDGET: [?GER.ZollvereinBudget|+3]§GB USD§!§!\n\n§YALLOTMENT:§! [?THIS.MemberZVBudget|+3]§GB USD§!\n\n§OAVAILABLE BUDGET:§! [?THIS.MemberSpentBudget|W3]§WB USD§! / [?THIS.MemberZVBudget|+3]§GB USD§!\n\nЦолльферайн – це новий грандіозний проект економічного співробітництва між багатьма націями Європи. Ініційований §gНімеччиною§! §GGang of Four§!, він прагне об'єднати континент під єдиним, спільним ринком, забезпечуючи економічне співробітництво та взаємну стабільність у процесі."
+SGR_Zollverein_members_investment_category_desc:0 "\n\n\n\n\n\n§QTOTAL BUDGET: [?GER.ZollvereinBudget|+3]§GB USD§!§!\n\n§YALLOTMENT:§! [?THIS.MemberZVBudget|+3]§GB USD§!\n\n§OAVAILABLE BUDGET:§! [?THIS.MemberSpentBudget|W3]§WB USD§! / [?THIS.MemberZVBudget|+3]§GB USD§!\n\n§QЦолльферайн§! – це новий грандіозний проект економічного співробітництва між багатьма націями Європи. Ініційований §gНімеччиною§! §GGang of Four§!, він прагне об'єднати континент під єдиним, спільним ринком, забезпечуючи економічне співробітництво та взаємну стабільність у процесі."
 
 zv_quarterly_budget_tt:0 "§QTotal Budget§! і §YAllotment§! будуть оновлені."
 
@@ -50,7 +50,7 @@ SGR_ZV_debt_reduction:0 "Виплата боргу"
 SGR_ZV_debt_reduction_desc:0 "Хоча це не найелегантніше рішення для нашої зростаючої проблеми з боргом, бюджет Цолльферайн все одно може стати джерелом грошей для виплати державного боргу."
 SGR_ZV_debt_reduction_cost:0 "§Y150M§! £GFX_dollar_sign"
 SGR_ZV_debt_reduction_cost_blocked:0 "§R150M§! £GFX_dollar_sign"
-SGR_ZV_debt_reduction_tt:0 "§W§RБорги§! і §Rпроцентні ставки§! знизяться на §Y200M USD§! і §Y1.5%§! відповідно."
+SGR_ZV_debt_reduction_tt:0 "§W§RБорги§! і §Rпроцентні ставки§! знизяться на §Y200M USD§! і §Y1.5%§! відповідно.§!"
 
 SGR_ZV_oil_exploration:0 "Інвестуйте в альтернативну енергетику"
 SGR_ZV_oil_exploration_desc:0 "Нафта стала кров'ю сучасної цивілізації, і саме ця криза показала нам, наскільки цінною є ця кров. Час інвестувати в альтернативні джерела енергії."
@@ -63,9 +63,9 @@ SGR_ZV_fight_systematic_issues_desc:0 "Незалежно від геополі�
 
 # Projects
 
-SGR_RSFSTP_Extend_Railway:0 "Розширити програму швидкісних залізничних трас Reichsschnellfahrstreckenprogramm"
-SGR_RSFSTP_Extend_Railway_desc:0 "Програма райхшвидкісних залізничних ліній (Reichsschnellfahrstreckenprogramm) досягла такого прогресу, що ми можемо зменшити витрати та підвищити ефективність будівництва залізничних ліній. Тепер, коли існує пряма лінія високошвидкісної залізниці з Праги до Ґерманії, перед нами відкрилася нова можливість. Краків, місто з гідною існуючою залізничною інфраструктурою та великими можливостями для розширення, тепер постає як досяжна мета для розширення. Якщо ми продовжимо лінію, це значно посилить зв’язок Польщі з Райхом."
-SGR_RSFSTP_Krakau_Trigger:0 "§WЗавершено §Gбудівництво§! §Yлінії Прага-Ґерманія§!. Не §Rзавершено§! §!§gReichsschnellfahrstreckenprogramm§!."
+SGR_RSFSTP_Extend_Railway:0 "Розширити програму швидкісних залізничних трас §gReichsschnellfahrstreckenprogramm§!"
+SGR_RSFSTP_Extend_Railway_desc:0 "Програма райхшвидкісних залізничних ліній (Reichsschnellfahrstreckenprogramm) досягла такого прогресу, що ми можемо зменшити витрати та підвищити ефективність будівництва залізничних ліній. Тепер, коли існує пряма лінія високошвидкісної залізниці з Праги до Ґерманії, перед нами відкрилася нова можливість.\n\nКраків, місто з гідною існуючою залізничною інфраструктурою та великими можливостями для розширення, тепер постає як досяжна мета для розширення. Якщо ми продовжимо лінію, це значно посилить зв’язок Польщі з Райхом."
+SGR_RSFSTP_Krakau_Trigger:0 "§WЗавершено §Gбудівництво§! §Yлінії Прага-Ґерманія§!.\n    Не §Rзавершено§! §!§gReichsschnellfahrstreckenprogramm§!."
 
 # Standards #
 
@@ -249,10 +249,10 @@ SGR_daimler_button_tt:0 "Доступно, коли сила компанії с
 SGR_europes_dreams_tt:0 "§YПлатежі до бюджету Цолльферайну зростуть на §G5%§!, а виплати до бюджету Німеччини зменшаться на §R10%§!§!"
 SGR_reichs_needs_tt:0 "§YПлатежі до бюджету Цолльферайну зростуть на §G5%§!, а виплати до бюджету Німеччини зростуть на §G5%§!§!"
 
-SGR_erhard_plan_tt:0 "§GПлан Ерхарда необхідно запустити якомога раніше та дотримуватися якомога ближче для досягнення найкращих результатів.§!"
-SGR_skilled_labour_increase_small_tt:0 "§GКваліфікована робоча сила трохи виграє від цього.§!"
-SGR_skilled_labour_increase_mid_tt:0 "§GКваліфікована робоча сила виграє від цього.§!"
-SGR_skilled_labour_increase_big_tt:0 "§GКваліфікована робоча сила значно виграє від цього!§!"
+SGR_erhard_plan_tt:0 "§GПлан Ерхарда необхідно запустити якомога раніше та дотримуватися якомога ближче для досягнення найкращих результатів.§!\n"
+SGR_skilled_labour_increase_small_tt:0 "§GКваліфікована робоча сила трохи виграє від цього.§!\n"
+SGR_skilled_labour_increase_mid_tt:0 "§GКваліфікована робоча сила виграє від цього.§!\n"
+SGR_skilled_labour_increase_big_tt:0 "§GКваліфікована робоча сила значно виграє від цього!§!\n"
 
 SGR_repatriation_started_tt:0 "§YЧас діяти за нашими обіцянками.§!"
 SGR_repatriation_increase_small:0 "§WЗусилля з репатріації будуть §Gдещо посилені§!.§!"
@@ -426,7 +426,7 @@ SGR_westnorway:0 "§YВЕСТЛАНДЕТ§!"
 SGR_crimea:0 "§YГОТЕНЛАНД§!"
 SGR_uppervolga:0 "§YОБЕРВОЛГА§!"
 SGR_lowervolga:0 "§YНІДЕРВОЛГА§!"
-SGR_bessarabia:0 "§YTRANSNISTRIEN§!"
+SGR_bessarabia:0 "§YТРАНСНІСТРІЯ§!"
 
 #State powers
 
@@ -484,20 +484,20 @@ SGR_RSFSTP_mult_OC:0 "  - Нафтова криза: §R250%§! до §Yориг
 SGR_project_name_RSFSTP:0 "§gПрограма райхшвидкісних залізничних ліній§!"
 SGR_project_name_RUSSIAN_WALL:0 "§OРуський вал§!"
 
-SGR_project_colour_green:0 "§Gin"
-SGR_project_colour_red:0 "§Rde"
+SGR_project_colour_green:0 "§Gв§!"
+SGR_project_colour_red:0 "§Rde§!"
 SGR_project_colour_green_no_text:0 "§G"
 SGR_project_colour_red_no_text:0 "§R"
 
-GER_SGR_RSFSTP_begin_tt:0 "§WПрограма §gReichsschnellfahrstreckenprogramm§! почне будівництво.\n\nЩомісяця більше §Rрабів§! буде репатрійовано, і §Gзростання кваліфікованої робочої сили§! збільшиться разом з будівництвом §gReichsschnellfahrstreckenprogramm§!."
-GER_SGR_RSFSTP_abs_tt:0 "§WЗалучення допомоги ІҐ Фабен та Deutsche Bank до §gReichsschnellfahrstreckenprogramm§! змусить нас зробити деякі поступки.§!"
-GER_SGR_RSFSTP_halt_tt:0 "§WБудівництво §gReichsschnellfahrstreckenprogramm§! буде §Rпризупинено§!, і витрати на утримання існуючої інфраструктури збільшаться на §R250%§!. Зміна наших §Yінвестицій§! у §gReichsschnellfahrstreckenprogramm§! буде §Rзаблокована§!."
-GER_SGR_RSFSTP_liberate_tt:0 "§WПрогрес у будівництві §gReichsschnellfahrstreckenprogramm§! зменшиться на §R5%§!. §R25,000§! §Rрабів§! було §Gзвільнено§! у регіонах, де будівництво відбувалося.§!"
-SGR_RSFSTP_krakau_unlock_tt:0 "\n§WРозблоковує варіант §Gрозширити§! §gReichsschnellfahrstreckenprogramm§! до §YKrakau§!."
+GER_SGR_RSFSTP_begin_tt:0 "§WПрограма §gReichsschnellfahrstreckenprogramm§! §Yпочне§! будівництво.\n\nЩомісяця більше §Rрабів§! буде репатрійовано, і §Gзростання кваліфікованої робочої сили§! збільшиться разом з будівництвом §gReichsschnellfahrstreckenprogramm§!.§!"
+GER_SGR_RSFSTP_abs_tt:0 "§WЗалучення допомоги ІҐ Фабен та Deutsche Bank до §gReichsschnellfahrstreckenprogramm§! змусить нас зробити деякі поступки.§!\n"
+GER_SGR_RSFSTP_halt_tt:0 "§WБудівництво §gReichsschnellfahrstreckenprogramm§! буде §Rпризупинено§!, і витрати на утримання існуючої інфраструктури збільшаться на §R250%§!.\nЗміна наших §Yінвестицій§! у §gReichsschnellfahrstreckenprogramm§! буде §Rзаблокована§!.§!"
+GER_SGR_RSFSTP_liberate_tt:0 "§WПрогрес у будівництві §gReichsschnellfahrstreckenprogramm§! §Rзменшиться§! на §R5%§!.\n§R25,000§! §Rрабів§! було §Gзвільнено§! у регіонах, де будівництво відбувалося.§!"
+SGR_RSFSTP_krakau_unlock_tt:0 "\n§W§YРозблоковує§! варіант §Gрозширити§! §gReichsschnellfahrstreckenprogramm§! до §YKrakau§!.§!"
 
-SGR_RSFSTP_modifer_impact_tt:0 "§WКожна провінція, покрита §gReichsschnellfahrstreckenprogramm§!, отримає §Gзбільшення§! в §Yрівень залізничної інфраструктури§!, §Oзростання ВВП штату§! і §Yрівень інфраструктури§!."
+SGR_RSFSTP_modifer_impact_tt:0 "§WКожна провінція, покрита §gReichsschnellfahrstreckenprogramm§!, отримає §Gзбільшення§! в §Yрівень залізничної інфраструктури§!, §Oзростання ВВП штату§! і §Yрівень інфраструктури§!.§!"
 
-SGR_project_monthly_change_tt:0 "§WЩомісячний прогрес [GetSGRProjectName] зміниться §GetSGRProjectColour%§! на [GetSGRProjectColourNoText][?SGR_Amount_Change_Mod_temp?0.1|=2]%§!, що принесе його до §Y[?SGR_Amount_Change_Mod_temp_tt|2]%§!."
+SGR_project_monthly_change_tt:0 "§WЩомісячний прогрес [GetSGRProjectName] зміниться [GetSGRProjectColour]§! на [GetSGRProjectColourNoText][?SGR_Amount_Change_Mod_temp?0.1|=2]%§!, що принесе його до §Y[?SGR_Amount_Change_Mod_temp_tt|2]%§!."
 
 SGR_RSFSTP_repatriation_add_tt:0 "§WКількість рабів, репатрійованих щомісяця §gReichsschnellfahrstreckenprogramm§!, збільшиться на §Gincreased§! §G[?RSFSTP_slave_repatriation_temp?0.1|=0]§!, що принесе його до §Y[?SGR_RSFSTP_slave_repatriation_temp|0]§!."
 SGR_RSFSTP_repatriation_sub_tt:0 "§WКількість рабів, репатрійованих щомісяця §gReichsschnellfahrstreckenprogramm§!, зменшиться на §Rdecreased§! §R[?RSFSTP_slave_repatriation_temp?0.1|=0]§!, що принесе його до §Y[?SGR_RSFSTP_slave_repatriation_temp|0]§!."
@@ -507,5 +507,5 @@ SGR_RSFSTP_workforce_sub_tt:0 "§WЗростання кваліфіковано�
 
 # Russian Wall
 
-SGR_russian_wall_bottom_text:0 "Проект §OРуссландволл§! на [%SGR_Project_Progress^RUSSIAN_WALL|G1]% завершено."
-GER_SGR_russian_wall_dynamic_modifier:0 "Russlandwall"
+SGR_russian_wall_bottom_text:0 "Проект §OРуссландволл§! на [?SGR_Project_Progress^RUSSIAN_WALL|G1]% завершено."
+GER_SGR_russian_wall_dynamic_modifier:0 "Руссландволл"

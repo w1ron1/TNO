@@ -284,7 +284,7 @@
  DIPLOMACY_SEND_ATTACHE_REQUEST_DESC:1 "Держава $COUNTRY|UY$ хоче допомогти нам у війні, надіславши військового аташе. Вони отримуватимуть розвіддані та військовий досвід від нас."
  CP_ATTACHE:0 "Надсилання аташе в: $COUNTRY|H$"
  DIPLOMACY_SEND_ATTACHE_CP_IMMEDIATE_COST:0 "Вартість утримання аташе: £command_power $VALUE$"
- DIPLOMACY_ACTION_NEGATIVE_COST_COMPACT:0 "£pol_power£ $VALUE|-0$ "
+ DIPLOMACY_ACTION_NEGATIVE_COST_COMPACT:0 "£pol_power $VALUE|-0$ "
  DIPLOMACY_ACTION_NEUTRAL_COST_COMPACT:0 "£pol_power£ $VALUE|Y0$ "
  DIPLOMACY_ACTION_NEUTRAL_COST_COMPACT_FI:0 "£faction_initiative_texticon£  $VALUE|Y0$ "
  DIPLOMACY_ACTION_NEGATIVE_COST_COMPACT_FI:0 "£faction_initiative_texticon£  $VALUE|-0$ "
